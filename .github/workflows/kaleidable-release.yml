@@ -2,6 +2,11 @@ name: kaleidable-release
 
 on:
   push:
+    branches: [main]
+    paths:
+      - '0_global/**'
+      - '1_app/Kaleidable/**'
+      - '.github/workflows/kaleidable-release.yml'
     tags:
       - 'kaleidable-v*'
 
@@ -72,7 +77,10 @@ jobs:
         run: sudo apt-get install -y python3-gi gir1.2-webkit2-4.1 libgl1 libxcb-cursor0 && python -m pip install "pywebview[qt]"
       - if: matrix.os == 'windows-latest'
         run: choco install innosetup -y
-      - run: python src/platform/desktop/package.py --version "${GITHUB_REF_NAME#kaleidable-v}"
+      - run: |
+          version=0.0.0
+          if [ "$GITHUB_REF_TYPE" = tag ]; then version="${GITHUB_REF_NAME#kaleidable-v}"; fi
+          python src/platform/desktop/package.py --version "$version"
         shell: bash
         working-directory: ${{ env.PROJECT_DIR }}/1_app/Kaleidable
       - uses: actions/upload-artifact@v4
@@ -81,6 +89,7 @@ jobs:
           path: ${{ env.PROJECT_DIR }}/1_app/Kaleidable/dist/desktop/${{ matrix.artifact }}
 
   publish:
+    if: github.ref_type == 'tag'
     needs: package
     runs-on: ubuntu-latest
     permissions:
