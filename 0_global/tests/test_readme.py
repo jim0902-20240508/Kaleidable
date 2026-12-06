@@ -90,7 +90,7 @@ class ReadmeTest(unittest.TestCase):
 
     def test_file_in_two_sections_is_allowed(self):
         rows = self.complete_rows()
-        rows[1][0] = '右欄/轉換器/其他'
+        rows[2][0] = rows[3][0] = '右欄/轉換器/其他'
         self.write_readme(rows)
         self.assertEqual(check_readme(self.root).blocked, [])
 

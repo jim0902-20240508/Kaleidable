@@ -31,11 +31,11 @@ class ParseBuildCsvTest(unittest.TestCase):
         self.assertIs(preview['window']['maximize'], True)
 
     def test_duplicate_path_is_rejected(self):
-        with self.assertRaisesRegex(BuildConfigError, '第 3 列'):
+        with self.assertRaisesRegex(BuildConfigError, '第 3 排'):
             parse_build_csv('path,value\na/root,.\na/root,..\n')
 
     def test_conflicting_path_is_rejected(self):
-        with self.assertRaisesRegex(BuildConfigError, '第 3 列'):
+        with self.assertRaisesRegex(BuildConfigError, '第 3 排'):
             parse_build_csv('path,value\na/t/window,x\na/t/window/maximize,true\n')
 
     def test_missing_columns_are_rejected(self):

@@ -237,7 +237,7 @@ class CsvToMarkdownTest(unittest.TestCase):
 
     def test_marks_in_url_and_hash_in_section_are_rejected(self):
         header = "section:category,term:category,definition,example,url\n"
-        for row, message in (("甲,a,1,,https://x.org/▶", "第 2 列「url」含有 ▶"), ("#甲,a,1,,", "第 2 列「section」含有 #")):
+        for row, message in (("甲,a,1,,https://x.org/▶", "第 2 排「url」含有 ▶"), ("#甲,a,1,,", "第 2 排「section」含有 #")):
             with self.subTest(row=row), self.assertRaisesRegex(ConversionError, message):
                 table_to_markdown(read_csv((header + row + "\n").encode("utf-8"))[0])
 
@@ -335,7 +335,7 @@ class ConvertEndpointTest(unittest.TestCase):
 
     def test_detect(self):
         result = detect_endpoint(DetectRequest(source_format="md", source_path=str(self.source)))
-        self.assertEqual(result, {"template": "term", "term_mismatch": {"missing": [], "extra": []}})
+        self.assertEqual(result, {"template": "term", "source_template": "term", "term_mismatch": {"missing": [], "extra": []}})
 
     def test_detect_failure_returns_empty(self):
         result = detect_endpoint(DetectRequest(source_format="md", source_path=str(self.folder / "missing.md")))
