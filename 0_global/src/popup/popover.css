@@ -1,0 +1,15 @@
+.global-popover {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  z-index: 1000;
+  box-sizing: border-box;
+  max-height: var(--popover-max-height);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 8px 12px;
+  background: var(--bg-block);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--fg-body);
+}

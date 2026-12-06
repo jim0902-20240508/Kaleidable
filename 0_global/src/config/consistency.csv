@@ -1,0 +1,16 @@
+category,id,value
+hint_class,global-context-menu-hotkey,
+hint_class,suggest-note,
+single_item_pattern,只取第一個選取項目,\bselected\w*(?:\(\))?\[0\]
+single_item_pattern,只把第一項設為編輯對象,\.value\s*=\s*\w+\[0\]
+single_item_pattern,只依點擊的欄排序,\bsortBy\(\s*index\b
+scoped_prefix,table,
+scoped_prefix,markdown,
+min_body_length,,120
+single_select,@global/src/controls/path-input.js,路徑自動完成，單一值
+single_select,@global/src/sources/panel.js,語言選擇，單一值
+single_select,@global/src/controls/choice-input.js,單選下拉元件本身
+allowed_duplicate,isBlank,各檔判斷的空白定義不同
+allowed_duplicate,dropTargetAt,三處拖放的判斷方式不同
+allowed_duplicate,hideTooltip,tabs/selection.js 為選取模式的區域函式
+allowed_duplicate,handleKey,區域鍵盤處理

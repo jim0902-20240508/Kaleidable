@@ -1,0 +1,143 @@
+.config-panel,
+.config-panel *,
+.config-panel *::before,
+.config-panel *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.config-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+  font-family: var(--font-family);
+  font-size: 14px;
+  line-height: 1.2;
+  color: var(--fg-body);
+  background: var(--bg-sidebar);
+  user-select: text;
+  -webkit-user-select: text;
+}
+.config-panel .config-panel-language {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: var(--divider-config-language-width) solid var(--divider-config-language-color);
+}
+.config-panel .config-panel-language-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  color: var(--fg-title);
+}
+.config-panel .config-panel-language-icon > .global-icon {
+  width: 16px;
+  height: 16px;
+}
+.config-panel .config-panel-language-input {
+  flex: 1;
+}
+.config-panel .config-panel-language-input > .config-panel-field {
+  width: 100%;
+}
+.config-panel .config-panel-field {
+  height: 28px;
+  padding: 2px 8px;
+  font: inherit;
+  color: inherit;
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  box-shadow: none;
+  appearance: auto;
+}
+.config-panel .config-panel-field:focus {
+  outline: none;
+  border-color: var(--border-focus);
+  box-shadow: none;
+}
+.config-panel input[type="checkbox"] {
+  appearance: auto;
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.config-panel .config-panel-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.config-panel .config-panel-sublabel {
+  color: var(--fg-title);
+}
+.config-panel .config-panel-title {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.config-panel .config-panel-note {
+  font-size: 12px;
+  color: var(--fg-body);
+}
+.config-panel .config-panel-note.error,
+.config-panel .config-panel-mark.error,
+.config-panel .config-panel-error {
+  color: var(--red);
+}
+.config-panel .config-panel-mark.success {
+  color: var(--green);
+}
+.config-panel .config-panel-error {
+  flex-basis: 100%;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.config-panel .config-panel-path.invalid {
+  border-color: var(--red);
+}
+.config-panel .path-input {
+  flex: 1;
+}
+.config-panel input::placeholder {
+  color: var(--fg-body);
+  opacity: 1;
+}
+.config-panel .config-panel-path[readonly] {
+  color: var(--fg-body);
+}
+.config-panel .config-panel-hint {
+  font-size: 12px;
+  color: var(--fg-body);
+}
+.config-panel .config-panel-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.config-panel .config-panel-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 12px;
+  font: inherit;
+  color: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+  background: var(--bg-block);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  box-shadow: none;
+}
+.config-panel .config-panel-button > .global-icon {
+  width: 12px;
+  height: 12px;
+}
+.config-panel .config-panel-button:hover {
+  background-image: var(--hover-layer);
+}
+.config-panel .config-panel-button.primary {
+  border-color: var(--border-focus);
+}

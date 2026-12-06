@@ -1,0 +1,4 @@
+﻿file,name,columns,types,condition,fg,bg,tag_fg,tag_bg,enabled
+,負數,平均;最大;最小,number,< 0,,#990000,,,
+,0,平均;最大;最小,number,= 0,,#999900,,,
+,正數,平均;最大;最小,number,> 0,,#009900,,,

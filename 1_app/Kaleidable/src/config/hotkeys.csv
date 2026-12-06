@@ -1,0 +1,69 @@
+category:category,action,hotkey
+edit,undo,Mod+Z
+edit,redo,Mod+Y / Mod+Shift+Z
+file,save,Mod+S
+file,close_tab,Mod+W
+file,new_tab,Mod+T / Mod+O
+file,reopen_tab,Mod+Shift+T
+file,next_tab,Ctrl+Tab / Ctrl+PageDown
+file,previous_tab,Ctrl+Shift+Tab / Ctrl+PageUp
+file,tab_1,Mod+1
+file,tab_2,Mod+2
+file,tab_3,Mod+3
+file,tab_4,Mod+4
+file,tab_5,Mod+5
+file,tab_6,Mod+6
+file,tab_7,Mod+7
+file,tab_8,Mod+8
+file,last_tab,Mod+9
+browser,block,Mod+N / Mod+Shift+N / Mod+Shift+W / Mod+H / Mod+J / Mod+P
+row,detail,Mod+Enter
+row,previous,PageUp
+row,next,PageDown
+markdown,done,Mod+Enter
+markdown,bold,Mod+B
+markdown,italic,Mod+I
+markdown,search,Mod+F
+markdown,find_next,F3 / Mod+G
+markdown,find_previous,Shift+F3 / Mod+Shift+G
+markdown,toggle_custom_bullet,Mod+Alt+B
+markdown,toggle_bullet_list,Alt+B
+markdown,toggle_numbered_list,Alt+N
+markdown,toggle_callout,Alt+O
+markdown,insert_table,Alt+T
+markdown,promote_heading,Alt+PageUp
+markdown,demote_heading,Alt+PageDown
+markdown,to_traditional,Mod+Alt+Shift+T
+markdown,sort_lines,Mod+R
+markdown,move_line_up,Alt+ArrowUp
+markdown,move_line_down,Alt+ArrowDown
+markdown,add_cursor_above,Mod+Alt+ArrowUp
+markdown,add_cursor_below,Mod+Alt+ArrowDown
+markup,red_text,Mod+1
+markup,orange_text,Mod+2
+markup,yellow_text,Mod+3
+markup,green_text,Mod+4
+markup,lightblue_text,Mod+5
+markup,blue_text,Mod+6
+markup,purple_text,Mod+7
+markup,white_text,Mod+0
+markup,black_text,Mod+-
+markup,red_highlight,Mod+Alt+1
+markup,orange_highlight,Mod+Alt+2
+markup,yellow_highlight,Mod+Alt+3
+markup,green_highlight,Mod+Alt+4
+markup,lightblue_highlight,Mod+Alt+5
+markup,blue_highlight,Mod+Alt+6
+markup,purple_highlight,Mod+Alt+7
+markup,white_highlight,Mod+Alt+0
+markup,black_highlight,Mod+Alt+-
+markup,horror,Ctrl+Alt+H
+markup,hover_expand,Ctrl+Alt+D
+replace,toggle_window,Alt+F
+replace,all,Mod+Alt+Shift+F
+replace,selection,Mod+Alt+F
+view,toggle_source,F5
+view,open_private,Alt+`
+link,paste_title,
+link,paste_plain,Mod+Shift+V
+link,enhance,Mod+Shift+E

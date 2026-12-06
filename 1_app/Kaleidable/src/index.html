@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaleidable</title>
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" href="app-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="generated/config.css">
+<link rel="stylesheet" href="/@global/ui/base.css">
+<link rel="stylesheet" href="/@global/ui/button-label.css">
+<link rel="stylesheet" href="/@global/list/search-input.css">
+<link rel="stylesheet" href="/@global/controls/item.css">
+<link rel="stylesheet" href="/@global/list/sortable-list.css">
+<link rel="stylesheet" href="/@global/popup/popover.css">
+<link rel="stylesheet" href="/@global/paging/pager.css">
+<link rel="stylesheet" href="/@global/list/sticky.css">
+<link rel="stylesheet" href="/@global/controls/text-input.css">
+<link rel="stylesheet" href="/@global/controls/choice-input.css">
+<link rel="stylesheet" href="/@global/controls/suggest-input.css">
+<link rel="stylesheet" href="/@global/controls/card.css">
+<link rel="stylesheet" href="environment/style.css?v=5">
+<script src="vendor/marked.min.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "@global/": "/@global/"
+  }
+}
+</script>
+</head>
+<body>
+
+<div class="main-wrapper">
+  <div class="document-area">
+    <div id="document-tabs"></div>
+    <div class="document-body">
+      <div class="main" id="document-content">
+        <div class="placeholder">
+          <h2>Kaleidable</h2>
+          <p>正在載入模組…</p>
+        </div>
+      </div>
+      <div id="row-detail-root"></div>
+    </div>
+  </div>
+</div>
+
+<script type="module">
+import { boot } from './environment/boot.js';
+boot();
+</script>
+</body>
+</html>

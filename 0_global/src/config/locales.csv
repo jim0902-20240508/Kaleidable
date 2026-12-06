@@ -1,0 +1,96 @@
+category,id,zh-TW,en,ja
+config,kind_settings,總設定,Settings,設定
+config,kind_locales,語言,Languages,言語
+config,kind_hotkeys,快捷鍵,Hotkeys,ショートカット
+config,summary_part,{kind} {count} 個,{kind}: {count},{kind} {count} 個
+config,summary_builtin,{kind} 內建,{kind}: built-in,{kind} 内蔵
+config,failed_count,{count} 個失敗,{count} failed,{count} 個失敗
+config,reloaded,已重載,Reloaded,再読み込み済み
+config,count,{count} 個,{count},{count} 個
+config,builtin,內建,Built-in,内蔵
+config,summary,{settings}、{locales}、{hotkeys},"{settings}, {locales}, {hotkeys}",{settings}、{locales}、{hotkeys}
+config,summary_extra,{summary}、{part},"{summary}, {part}",{summary}、{part}
+config,summary_failed,{summary}；{failed},{summary}; {failed},{summary}。{failed}
+config,detail,{count}・{detail},{count} · {detail},{count}・{detail}
+config,reloaded_no_known,已重載，但總設定沒有可用的設定,"Reloaded, but the settings files have no usable keys",再読み込み済みですが、設定ファイルに使える項目がありません
+config,applied_keys,套用 {count} 項設定,Applied {count} settings,{count} 項目の設定を適用
+config,no_known,沒有可用的設定，請確認是正確的 YAML 設定檔,"No usable settings, check that it is a valid YAML config file",使える設定がありません。正しい YAML 設定ファイルか確認してください
+config,load_error,載入失敗：{error},Loading failed: {error},読み込みに失敗しました: {error}
+config,read_failed,讀取失敗：{path},Could not read {path},{path} を読み込めませんでした
+config,lists_file_invalid,config-lists.json 格式錯誤，修正前不會寫入：{error},"config-lists.json is invalid and will not be written until fixed: {error}",config-lists.json の形式が正しくないため、修正するまで書き込みません: {error}
+config,lists_save_failed,設定清單存檔失敗：{error},Could not save the config lists: {error},設定リストを保存できませんでした: {error}
+config_panel,language,語言,Language,言語
+config_panel,language_auto,自動（跟隨系統）,Automatic (system),自動（システムに合わせる）
+config_panel,settings_files,總設定,Settings,全体設定
+config_panel,locales_files,語言,Languages,言語
+config_panel,hotkeys_files,快捷鍵,Hotkeys,ショートカット
+config_panel,workspaces_files,工作區,Workspaces,ワークスペース
+config_panel,path_placeholder,檔案路徑或網址,File path or URL,ファイルのパスまたは URL
+config_panel,add_path,新增路徑,Add path,パスを追加
+config_panel,select_files,選取檔案,Select files,ファイルを選択
+config_panel,reload,重載,Reload,再読み込み
+item,close,關閉,Close,閉じる
+outline,tab_outline,大綱,Outline,アウトライン
+outline,tab_workspace,工作區,Workspaces,ワークスペース
+outline,tab_settings,設定,Settings,設定
+outline,reset,重置,Reset,リセット
+outline,more,更多操作,More actions,その他の操作
+outline,copy_outline,複製目錄,Copy outline,目次をコピー
+outline,copied,已複製至剪貼簿 ({count} 個標題),Copied {count} headings to clipboard,{count} 件の見出しをクリップボードにコピーしました
+outline,copy_failed,複製失敗,Copy failed,コピーに失敗しました
+outline,search_placeholder,搜尋標題...,Search headings...,見出しを検索...
+outline,no_match,找不到符合的標題,No matching headings,一致する見出しがありません
+outline,empty,尚無目錄,No outline yet,アウトラインがありません
+tabs,close_tab,關閉分頁,Close tab,タブを閉じる
+tabs,open_file,開啟檔案,Open file,ファイルを開く
+tabs,pinned,已釘選,Pinned,固定済み
+tabs,copied,已複製：{text},Copied: {text},コピーしました: {text}
+workspace,empty,請在設定分頁加入工作區,Add a workspace in the Settings tab,設定タブでワークスペースを追加してください
+workspace,empty_dir,（空資料夾）,(Empty folder),（空のフォルダー）
+workspace,loading,讀取中...,Loading...,読み込み中...
+workspace,load_failed,無法讀取這個資料夾,Cannot read this folder,このフォルダーを読み込めません
+workspace,missing_folder,資料夾不存在，請在設定分頁修改路徑,Folder not found; update the path in the Settings tab,フォルダーが見つかりません。設定タブでパスを変更してください
+workspace,open_failed,無法開啟：{name},Cannot open: {name},開けません：{name}
+workspace,search_placeholder,搜尋檔案...,Search files...,ファイルを検索...
+workspace,no_match,找不到符合的項目,No matching items,一致する項目がありません
+workspace,copied,已複製工作區樹,Copied workspace tree,ワークスペースツリーをコピーしました
+tree,edit_mode,編輯模式,Edit mode,編集モード
+tree,number_headings,新增編號,Add numbering,番号を追加
+tree,unnumber_headings,移除編號,Remove numbering,番号を削除
+tree,write_unsupported,此來源不支援寫入,This source cannot be edited,このソースは編集できません
+tree,new_file,新增檔案,New file,新規ファイル
+tree,open_default,開啟在預設應用程式,Open in default app,既定のアプリで開く
+tree,clipboard_empty,剪貼簿沒有可貼上的檔案,No files to paste from the clipboard,貼り付けるファイルがクリップボードにありません
+tree,rename,重新命名,Rename,名前を変更
+tree,copy,複製,Copy,コピー
+tree,copy_path,複製路徑,Copy path,パスをコピー
+tree,path_copied,已複製 {count} 個路徑,Copied {count} paths,{count} 個のパスをコピーしました
+tree,cut,剪下,Cut,切り取り
+tree,paste,貼上,Paste,貼り付け
+tree,duplicate,複製 {count} 份,Duplicate {count},{count} 件を複製
+tree,select_all,全選,Select all,すべて選択
+tree,rename_invalid,名稱不能包含路徑分隔字元,Names cannot contain path separators,名前にパス区切り文字は使えません
+tree,target_exists,已有同名項目：{name},An item named {name} already exists,同じ名前の項目があります：{name}
+tree,comment_heading_locked,註解內的標題只能重新命名與編號,Headings inside comments can only be renamed or numbered,コメント内の見出しは名前変更と番号付けのみ可能です
+tree,edit_conflict,檔案已變更，請重試,"The file has changed, please try again",ファイルが変更されました。もう一度お試しください
+tree,edit_failed,操作失敗：{error},Action failed: {error},操作に失敗しました：{error}
+tree,move_into_self,不能把資料夾放進自己或其子資料夾,Cannot put a folder inside itself,フォルダーを自身の中には入れられません
+tree,edit_encoding,只能改寫 UTF-8 檔案,Only UTF-8 files can be edited,UTF-8 のファイルのみ編集できます
+tree,number_unchanged,標題編號已是最新,Heading numbers are already up to date,見出し番号はすでに最新です
+tree,unnumber_unchanged,標題沒有編號,Headings have no numbers,見出しに番号はありません
+tree,edit_applied,已套用至 {name},Applied to {name},{name} に適用しました
+tree,sections_copied,已複製 {count} 個章節,Copied {count} sections,{count} 個のセクションをコピーしました
+tree,heading_name_invalid,標題名稱不能空白或換行,Heading names cannot be empty or contain line breaks,見出し名は空白や改行にできません
+tree,drag_comment_locked,註解內的標題不能拖曳,Headings inside comments cannot be dragged,コメント内の見出しはドラッグできません
+tree,section_into_self,不能把章節移進自己或其子章節,Cannot move a section into itself,セクションを自身の中には移動できません
+tree,delete,刪除,Delete,削除
+pager,page_prev,上一頁,Previous page,前のページ
+pager,page_next,下一頁,Next page,次のページ
+pager,page_input,頁碼,Page number,ページ番号
+position,total,/{total},/{total},/{total}
+pager,page_range,{from}-{to}/{total},{from}-{to}/{total},{from}-{to}/{total}
+tree,sections_deleted,已刪除 {count} 個章節,Deleted {count} sections,{count} 個のセクションを削除しました
+tree,recycled,已移到資源回收筒：{count} 項,Moved {count} items to the Recycle Bin,{count} 項目をごみ箱に移動しました
+tree,recycle_failed,無法移到資源回收筒：{name},Could not move to the Recycle Bin: {name},ごみ箱に移動できません：{name}
+search,clear,清除搜尋,Clear search,検索をクリア
+sortable_list,remove,刪除,Remove,削除

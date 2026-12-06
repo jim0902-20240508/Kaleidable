@@ -1,0 +1,50 @@
+category,id,value
+single_select,src/edit/cell.js,單選型別與日期「現在」只能有一個值
+single_select,src/filter/panel.js,篩選與排序
+single_select,src/cell-format/format-panel.js,條件格式
+single_select,src/filter/fields-panel.js,群組與欄寬模式
+single_select,src/markdown/table/html-style.js,框線粗細只能有一個值
+single_select,src/config/rule-file-select.js,寫回目標只能有一個檔案
+single_select,src/search/batch/window.js,一次執行一個規則組
+menu_alias,table.clear_cells,儲存格的 Delete 是清除內容，不是刪除排或欄
+allowed_name,table-font-size,儲存格內的 markdown 沿用表格字級
+allowed_name,table-row-height,詳細編輯以表格排高為單位
+allowed_name,table-border,工具列與詳細編輯沿用表格框線色
+allowed_name,markdown-fg,轉換器預覽沿用 Markdown 文字色
+allowed_name,markdown-gutter-fg,原始碼檢視沿用 Markdown 行號色
+allowed_name,markdown-paged-height,編輯器擴充寫入 Markdown 分頁高度
+allowed_duplicate,init,各模組的進入點
+allowed_duplicate,describe,各面板的建議說明
+allowed_duplicate,range,各檔的數列小工具
+allowed_duplicate,keyOf,各檔的位置鍵
+allowed_duplicate,valueOf,取值方式不同
+allowed_duplicate,contains,判斷範圍不同
+allowed_duplicate,sameText,一個不分大小寫、一個比對內容
+allowed_duplicate,cssColor,一個轉 CSS 變數、一個轉 LaTeX 顏色
+allowed_duplicate,updateRule,篩選與條件格式的規則結構不同
+allowed_duplicate,newRule,三種規則的預設值不同
+allowed_duplicate,readChoice,讀取的清單不同
+allowed_duplicate,formatRow,寫回的欄位不同
+allowed_duplicate,fileNameOf,未命名時的處理不同
+allowed_duplicate,extensionOf,輸入（路徑、名稱）與大小寫處理不同
+allowed_duplicate,CellEditor,CSV 表格與 md 表格的編輯框不同
+allowed_duplicate,isInside,參數與邊界不同
+allowed_duplicate,selectedRanges,一個處理文字、一個處理 CodeMirror 選取
+allowed_duplicate,fieldMatches,詳細編輯與原始碼檢視的比對對象不同
+allowed_duplicate,selectedText,一個讀欄位、一個讀編輯器
+allowed_duplicate,markMatches,一個標記編輯器、一個標記原始碼列
+allowed_duplicate,findClosing,HTML 與數學式的結尾不同
+allowed_duplicate,buildValue,HTML、數學式、表格的區塊值不同
+allowed_duplicate,hostAt,數學式與表格的區塊不同
+allowed_duplicate,enterAtSelection,數學式與表格的進入方式不同
+allowed_duplicate,enterHorizontally,數學式與表格的進入方式不同
+allowed_duplicate,enterVertically,數學式與表格的進入方式不同
+allowed_duplicate,escapeText,HTML 與 LaTeX 的跳脫不同
+allowed_duplicate,escapeHtml,跳脫的字元不同
+allowed_duplicate,replaceCells,參數與用途不同
+allowed_duplicate,arrangeRows,md 表格與 CSV 表格的排列不同
+allowed_duplicate,cellText,一個讀 DOM、一個產生顯示文字
+allowed_duplicate,reportClipboardError,md 表格會打包進 markdown-bundle，不能 import 表格的剪貼簿模組
+allowed_name,markdown-line-height,表格儲存格內的 markdown 沿用 Markdown 行高
+allowed_name,table-cell-padding-x,詳細編輯與表格儲存格同內距
+allowed_name,table-cell-line-height,詳細編輯與表格儲存格同行高

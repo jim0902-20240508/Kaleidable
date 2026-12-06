@@ -1,0 +1,27 @@
+.export-folder {
+  margin-bottom: var(--gap-outer);
+}
+
+.export-folder .path-input {
+  width: 100%;
+}
+
+.export-folder-input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: var(--gap-inner-y) var(--gap-inner-x);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--input-bg);
+  color: var(--fg-title);
+  font: inherit;
+  outline: none;
+}
+
+.export-folder-input:focus {
+  border-color: var(--border-focus);
+}
+
+.global-dialog-message.export-failed {
+  color: var(--red);
+}

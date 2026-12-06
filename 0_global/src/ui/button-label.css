@@ -1,0 +1,33 @@
+.global-button-icon,
+.global-button-text {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.global-button-icon .global-icon,
+.global-button-icon .global-button-image {
+  width: var(--button-icon-size);
+  height: var(--button-icon-size);
+}
+[data-button-display="icon"] .global-button-text,
+[data-button-display="text"] .global-button-icon {
+  display: none;
+}
+[data-menu-button-display] .global-context-menu .global-button-icon,
+[data-menu-button-display] .global-context-menu .global-button-text {
+  display: inline-flex;
+}
+[data-menu-button-display="icon"] .global-context-menu .global-button-text,
+[data-menu-button-display="text"] .global-context-menu .global-button-icon {
+  display: none;
+}
+.global-icon {
+  color: var(--icon-color);
+}
+:disabled .global-icon,
+.global-icon:disabled {
+  color: var(--icon-disabled-color);
+}
+button:disabled {
+  color: var(--fg-muted);
+}

@@ -1,0 +1,80 @@
+.sortable-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  outline: none;
+}
+
+.sortable-list .sortable-list-row.drop-before {
+  box-shadow: inset 0 var(--indicator-width) 0 var(--indicator-color);
+}
+
+.sortable-list .sortable-list-row.drop-after {
+  box-shadow: inset 0 calc(-1 * var(--indicator-width)) 0 var(--indicator-color);
+}
+
+.sortable-list .list-row-number {
+  cursor: grab;
+  touch-action: none;
+}
+
+.sortable-list .list-row-number:hover {
+  background-image: var(--hover-layer);
+}
+
+.sortable-list .sortable-list-row.disabled .sortable-list-remove {
+  color: var(--fg-muted);
+}
+
+.sortable-list.dragging,
+.sortable-list.dragging .list-row-number {
+  cursor: grabbing;
+}
+
+.sortable-list .sortable-list-remove,
+.sortable-list .sortable-list-add {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: 4px;
+  height: 28px;
+  margin: 0;
+  padding: 0 8px;
+  border: none;
+  border-radius: var(--item-radius);
+  background: transparent;
+  box-shadow: none;
+  color: var(--fg-body);
+  font: inherit;
+  cursor: pointer;
+}
+
+.sortable-list .sortable-list-remove {
+  width: 28px;
+  padding: 0;
+}
+
+.sortable-list .sortable-list-remove:hover,
+.sortable-list .sortable-list-add:hover {
+  background-image: var(--hover-layer);
+  color: var(--fg-title);
+}
+
+.sortable-list .sortable-list-remove .global-icon,
+.sortable-list .sortable-list-add .global-icon {
+  width: var(--button-icon-size);
+  height: var(--button-icon-size);
+}
+
+.sortable-list .sortable-list-empty {
+  padding: 4px;
+  color: var(--fg-body);
+}
+
+.sortable-list .sortable-list-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 2px;
+}

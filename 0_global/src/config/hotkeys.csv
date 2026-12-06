@@ -1,0 +1,16 @@
+category,action,hotkey
+tabs,open,Alt+Q
+tabs,open_reverse,Alt+Shift+Q
+tabs,open_sticky,Ctrl+Alt+Q
+tabs,confirm,Enter
+tabs,cancel,Escape
+tabs,close_item,Alt+W / Mod+W
+tabs,copy,c
+tree,edit_mode,Alt+E
+tree,new_file,Mod+N
+tree,open_default,Mod+Shift+Enter
+tree,rename,F2
+tree,copy_path,Mod+Shift+C
+tree,duplicate,Mod+D
+tree,select_all,Mod+A
+tree,delete,Delete

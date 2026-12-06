@@ -1,0 +1,803 @@
+.markdown-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.markdown-editor > .document-toolbar {
+  flex-shrink: 0;
+  width: 100%;
+  container-type: inline-size;
+}
+
+.markdown-editor .document-actions > :is(.document-pager, .rules-anchor) {
+  flex-shrink: 0;
+}
+
+.markdown-editor :is(.markdown-title, .document-actions, .document-search, .document-replace) {
+  min-width: 0;
+}
+
+.markdown-editor .document-actions > .header-btn {
+  flex-shrink: 0;
+}
+
+.markdown-editor {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.markdown-editor-host {
+  flex: 1;
+  min-height: 0;
+}
+
+.markdown-editor .cm-editor {
+  height: 100%;
+  color: var(--markdown-fg);
+  --pm-cursor-color: var(--fg-title);
+  --pm-link-color: var(--markdown-link-fg);
+  --pm-muted-color: var(--markdown-code-button-fg);
+  --pm-code-font: var(--markdown-code-block-font);
+  --pm-code-background-color: var(--markdown-code-block-bg);
+  --pm-code-btn-background-color: var(--markdown-code-button-bg);
+  --pm-code-btn-hover-background-color: var(--markdown-code-button-bg);
+  --pm-blockquote-vertical-line-background-color: var(--markdown-quote-line-color);
+}
+
+:is(.markdown-editor .cm-content, .cell-tooltip-markdown, .md-html) :is(h1, h2, h3, h4, h5, h6, h7, h8, h9) {
+  padding: 0 0 0 var(--hierarchy-indent) !important;
+  color: var(--hierarchy-color);
+}
+
+:is(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown, .md-html) :is(h1, h2, h3, h4, h5, h6, h7, h8, h9) {
+  font-weight: var(--markdown-heading-weight);
+}
+
+.code-keyword { color: var(--markdown-syntax-keyword); }
+.code-atom { color: var(--markdown-syntax-atom); }
+.code-literal { color: var(--markdown-syntax-literal); }
+.code-string { color: var(--markdown-syntax-string); }
+.code-regexp { color: var(--markdown-syntax-regexp); }
+.code-variable-definition { color: var(--markdown-syntax-variable-definition); }
+.code-local-variable { color: var(--markdown-syntax-local-variable); }
+.code-type { color: var(--markdown-syntax-type); }
+.code-class-name { color: var(--markdown-syntax-class-name); }
+.code-special-variable { color: var(--markdown-syntax-special-variable); }
+.code-property-definition { color: var(--markdown-syntax-property-definition); }
+.code-comment { color: var(--markdown-syntax-comment); }
+.code-invalid { color: var(--markdown-syntax-invalid); }
+
+.md-link { color: var(--markdown-link-fg); }
+.md-heading-mark { color: var(--markdown-heading-mark-fg); }
+.md-mark { color: var(--markdown-mark-fg); }
+.md-escape-mark { color: var(--markdown-escape-mark-fg); }
+.md-table-mark { color: var(--markdown-table-mark-fg); }
+
+.md-list-mark,
+.md-list-mark span,
+.cell-markdown li::before,
+:is(.cell-tooltip-markdown, .md-html, .md-table) li::marker {
+  color: var(--markdown-list-mark-fg);
+}
+
+.md-url {
+  color: var(--markdown-url-fg);
+  text-decoration: var(--markdown-url-line);
+  cursor: pointer;
+}
+
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) mark:not(:where(.search-match)) {
+  background: var(--darkyellow);
+  color: inherit;
+}
+
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.fg-red, .r-t) { color: var(--red); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.fg-orange, .o-t) { color: var(--orange); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.fg-yellow, .y-t) { color: var(--yellow); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.fg-green, .g-t) { color: var(--green); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.fg-blue, .bl-t) { color: var(--blue); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.fg-purple, .pu-t) { color: var(--purple); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) .l-t { color: var(--lightblue); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) .fg-brown { color: var(--brown); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.fg-black, .b-t) { color: var(--black); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.fg-white, .w-t) { color: var(--white); }
+
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.bg-red, .r-bg) { background: var(--darkred); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.bg-orange, .o-bg) { background: var(--darkorange); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.bg-yellow, .y-bg) { background: var(--darkyellow); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.bg-green, .g-bg) { background: var(--darkgreen); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.bg-blue, .bl-bg) { background: var(--darkblue); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.bg-purple, .pu-bg) { background: var(--darkpurple); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) .l-bg { background: var(--lightblue); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) .bg-brown { background: var(--darkbrown); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.bg-black, .b-bg) { background: var(--black); }
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.bg-white, .w-bg) { background: var(--white); }
+
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is(.bg-white, .w-bg, .l-bg) { color: var(--black); }
+
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) :is([class^="fg-"], [class*=" fg-"], [class$="-t"], [style^="color:"], [style*=";color:"]) :is(.bg-white, .w-bg, .l-bg) {
+  color: inherit;
+}
+
+.md-html {
+  padding: 0 6px;
+  overflow-x: auto;
+  white-space: normal;
+}
+
+.md-html summary {
+  cursor: pointer;
+}
+
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) .horror {
+  margin: 0;
+  color: var(--red);
+}
+
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) span.horror,
+.cell-markdown .horror {
+  display: inline-block;
+}
+
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) .horror:hover {
+  animation: horror 0.2s infinite;
+}
+
+@keyframes horror {
+  0% { transform: translate(0); }
+  10% { transform: translate(-2px, -2px); }
+  20% { transform: translate(2px, -2px); }
+  30% { transform: translate(-2px, 2px); }
+  40% { transform: translate(2px, 2px); }
+  50% { transform: translate(-2px, -2px); }
+  60% { transform: translate(2px, -2px); }
+  70% { transform: translate(-2px, 2px); }
+  80% { transform: translate(-2px, -2px); }
+  90% { transform: translate(2px, -2px); }
+  100% { transform: translate(0); }
+}
+
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) span.hover-expand-tooltip {
+  cursor: pointer;
+}
+
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) span.hover-expand-tooltip:not([open]) {
+  font-size: 0;
+  line-height: 0;
+}
+
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) span.hover-expand-tooltip:not([open]) > * {
+  display: none;
+}
+
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) span.hover-expand-tooltip::before {
+  content: '▶';
+  font-size: 1rem;
+  line-height: normal;
+}
+
+:where(.markdown-editor .cm-content, .cell-markdown, .cell-tooltip-markdown) span.hover-expand-tooltip[open]::before {
+  content: '▼';
+}
+
+.cell-markdown span.hover-expand-tooltip::before {
+  font-size: var(--table-font-size);
+}
+
+.cell-markdown :is(sup, sub) {
+  line-height: 0;
+}
+
+.md-strong,
+:is(.cell-markdown, .cell-tooltip-markdown, .md-html, .md-table) strong {
+  color: var(--markdown-strong-fg);
+  font-weight: var(--markdown-strong-weight);
+}
+
+.md-emphasis,
+:is(.cell-markdown, .cell-tooltip-markdown, .md-html, .md-table) em {
+  color: var(--markdown-emphasis-fg);
+  font-style: var(--markdown-emphasis-style);
+}
+
+.md-strikethrough,
+:is(.cell-markdown, .cell-tooltip-markdown, .md-html, .md-table) del {
+  color: var(--markdown-strikethrough-fg);
+  text-decoration: var(--markdown-strikethrough-line);
+}
+
+.markdown-editor .cm-editor .cm-rendered-link,
+:is(.cell-tooltip-markdown, .md-html, .md-table) a {
+  color: var(--markdown-link-fg);
+  text-decoration: var(--markdown-link-line);
+  cursor: pointer;
+}
+
+.markdown-editor .cm-editor .cm-rendered-list-mark {
+  color: var(--markdown-list-mark-fg);
+}
+
+:is(.cell-tooltip-markdown, .md-html) :is(ul, ol) {
+  padding-left: var(--markdown-list-indent);
+}
+
+.markdown-editor .cm-checkbox,
+:is(.cell-tooltip-markdown, .md-html) input {
+  width: var(--markdown-task-size);
+  height: var(--markdown-task-size);
+}
+
+.markdown-editor .cm-checkbox,
+:is(.cell-markdown, .cell-tooltip-markdown, .md-html) input {
+  accent-color: var(--markdown-task-accent);
+}
+
+.cm-blockquote-line,
+:is(.cell-markdown, .cell-tooltip-markdown, .md-html) blockquote {
+  color: var(--markdown-quote-fg);
+}
+
+.markdown-editor .cm-editor .cm-blockquote-line::before,
+.markdown-editor .cm-editor .cm-nested-blockquote-border {
+  border-left-width: var(--markdown-quote-line-width);
+}
+
+:is(.cell-tooltip-markdown, .md-html) blockquote {
+  padding-left: 0.6em;
+  border-left: var(--markdown-quote-line-width) solid var(--markdown-quote-line-color);
+}
+
+.markdown-editor .cm-editor .cm-inline-code,
+:is(.cell-markdown, .cell-tooltip-markdown, .md-html, .md-table) code {
+  border-radius: var(--markdown-code-radius);
+  background: var(--markdown-code-bg);
+  color: var(--markdown-code-fg);
+  font-family: var(--markdown-code-font);
+  font-size: var(--markdown-code-size);
+}
+
+.markdown-editor .cm-editor .cm-inline-code,
+:is(.cell-tooltip-markdown, .md-html, .md-table) code {
+  padding: var(--markdown-code-padding);
+  border: 1px solid var(--markdown-code-border);
+}
+
+.cell-markdown code {
+  font-size: inherit;
+}
+
+.markdown-editor .cm-editor .cm-fenced-code-line,
+:is(.cell-tooltip-markdown, .md-html) pre {
+  background: var(--markdown-code-block-bg);
+  font-size: var(--markdown-code-block-size);
+}
+
+.markdown-editor .cm-editor .cm-fenced-code-line,
+:is(.cell-markdown, .cell-tooltip-markdown, .md-html) pre {
+  color: var(--markdown-code-block-fg);
+  font-family: var(--markdown-code-block-font);
+}
+
+:is(.cell-tooltip-markdown, .md-html) pre {
+  padding: 0.2rem 0.4rem;
+  border: 1px solid var(--markdown-code-block-border);
+  border-radius: var(--markdown-code-block-radius);
+  white-space: pre-wrap;
+}
+
+:is(.cell-markdown, .cell-tooltip-markdown, .md-html) pre code {
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+}
+
+.markdown-editor .cm-editor .cm-fenced-code-line {
+  border-right: 1px solid var(--markdown-code-block-border);
+  border-left: 1px solid var(--markdown-code-block-border);
+}
+
+.markdown-editor .cm-editor .cm-lead-tab {
+  display: inline-block;
+  text-indent: 0;
+}
+
+.markdown-editor .cm-editor .cm-fenced-code-line-first {
+  border-top: 1px solid var(--markdown-code-block-border);
+  border-top-left-radius: var(--markdown-code-block-radius);
+  border-top-right-radius: var(--markdown-code-block-radius);
+}
+
+.markdown-editor .cm-editor .cm-fenced-code-line-last {
+  border-bottom: 1px solid var(--markdown-code-block-border);
+  border-bottom-left-radius: var(--markdown-code-block-radius);
+  border-bottom-right-radius: var(--markdown-code-block-radius);
+}
+
+.markdown-editor .cm-editor .cm-code-block-lang-container {
+  color: var(--markdown-code-language-fg);
+  font-size: var(--markdown-code-language-size);
+}
+
+:is(.markdown-editor .cm-horizontal-rule-container, .cell-tooltip-markdown, .md-html) hr {
+  border: none;
+  border-top: var(--markdown-rule-width) solid var(--markdown-rule-color);
+}
+
+:is(.cell-tooltip-markdown, .md-html, .md-table, .cell-markdown) table {
+  font-size: var(--markdown-table-size);
+}
+
+:is(.cell-tooltip-markdown, .md-html, .md-table, .cell-markdown) table :is(th, td) {
+  padding: var(--markdown-table-padding);
+  border: 1px solid var(--markdown-table-border);
+}
+
+:is(.cell-tooltip-markdown, .md-html, .cell-markdown) table[style*="--cell-border"] :is(th, td) {
+  border: var(--cell-border);
+}
+
+:is(.cell-tooltip-markdown, .md-html, .md-table, .cell-markdown) table th {
+  background: var(--markdown-table-header-bg);
+  color: var(--markdown-table-header-fg);
+}
+
+:is(.cell-tooltip-markdown, .md-html, .md-table, .cell-markdown) tbody tr:nth-child(odd) td {
+  background: var(--markdown-table-row-odd);
+}
+
+:is(.cell-tooltip-markdown, .md-html, .md-table, .cell-markdown) tbody tr:nth-child(even) td {
+  background: var(--markdown-table-row-even);
+}
+
+.markdown-editor .cm-editor .cm-scroller {
+  overflow: auto;
+  font-family: var(--markdown-font-family);
+  line-height: var(--markdown-line-height);
+}
+
+.markdown-page .markdown-editor-host {
+  background: var(--bg-panel);
+}
+
+.markdown-editor .markdown-editor-host .cm-editor .cm-gutters {
+  background: var(--bg-panel);
+  border: none;
+}
+
+.markdown-editor .cm-editor .cm-content {
+  position: relative;
+}
+
+.markdown-editor .cm-editor .cm-content::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  background: var(--input-bg);
+}
+
+.markdown-editor .cm-editor .cm-line.cm-activeLine {
+  background-color: var(--markdown-active-line-bg);
+}
+
+.markdown-editor .cm-editor .cm-gutters {
+  margin-left: auto;
+  color: var(--markdown-gutter-fg);
+  font-size: var(--markdown-gutter-size);
+  line-height: calc(var(--markdown-font-size) * var(--markdown-line-height));
+}
+
+.markdown-editor .cm-editor .cm-content {
+  max-width: var(--markdown-content-width);
+  margin: 0 auto;
+  padding: var(--gap-outer);
+  font-family: inherit;
+  font-size: var(--markdown-font-size);
+}
+
+.markdown-editor .cm-editor .cm-gutters + .cm-content {
+  margin-left: 0;
+}
+
+.markdown-editor-host.width-edge,
+.markdown-editor-host.width-edge * {
+  cursor: col-resize;
+}
+
+.markdown-editor-host.width-edge > .cm-editor > .cm-scroller > .cm-content {
+  box-shadow: 4px 0 0 var(--fg-title);
+}
+
+.markdown-editor-host:has(> .cm-paged) {
+  box-sizing: border-box;
+  padding: var(--gap-outer) 0;
+}
+
+.markdown-editor .cm-editor.cm-paged .cm-scroller {
+  scrollbar-width: none;
+}
+
+.markdown-editor .cm-editor.cm-paged .cm-content {
+  padding: 0 var(--gap-outer);
+}
+
+.markdown-editor .cm-editor .cm-selectionBackground,
+.markdown-editor .cm-editor.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground {
+  background: var(--bg-active);
+}
+
+.markdown-editor .cm-editor .cm-line {
+  padding: 0 6px;
+}
+
+.markdown-editor .search-match,
+.markdown-editor .search-match span {
+  color: var(--search-match-fg);
+}
+
+.markdown-editor .search-match-current {
+  outline: 2px solid var(--fg-title);
+}
+
+.markdown-title {
+  overflow: hidden;
+  color: var(--fg-title);
+  font-size: 16px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.markdown-editor .cm-line.md-callout {
+  background-color: var(--bg-block);
+}
+
+.markdown-editor .cm-line.md-callout-title {
+  font-weight: var(--markdown-heading-weight);
+}
+
+.markdown-editor .cm-line.md-callout-note {
+  --pm-blockquote-vertical-line-background-color: var(--callout-note-color);
+  --markdown-quote-line-color: var(--callout-note-color);
+}
+
+.markdown-editor .cm-line.md-callout-note.md-callout-title,
+.markdown-editor .cm-line.md-callout-note.md-callout-title span {
+  color: var(--callout-note-color);
+}
+
+.markdown-editor .cm-line.md-callout-abstract {
+  --pm-blockquote-vertical-line-background-color: var(--callout-abstract-color);
+  --markdown-quote-line-color: var(--callout-abstract-color);
+}
+
+.markdown-editor .cm-line.md-callout-abstract.md-callout-title,
+.markdown-editor .cm-line.md-callout-abstract.md-callout-title span {
+  color: var(--callout-abstract-color);
+}
+
+.markdown-editor .cm-line.md-callout-info {
+  --pm-blockquote-vertical-line-background-color: var(--callout-info-color);
+  --markdown-quote-line-color: var(--callout-info-color);
+}
+
+.markdown-editor .cm-line.md-callout-info.md-callout-title,
+.markdown-editor .cm-line.md-callout-info.md-callout-title span {
+  color: var(--callout-info-color);
+}
+
+.markdown-editor .cm-line.md-callout-tip {
+  --pm-blockquote-vertical-line-background-color: var(--callout-tip-color);
+  --markdown-quote-line-color: var(--callout-tip-color);
+}
+
+.markdown-editor .cm-line.md-callout-tip.md-callout-title,
+.markdown-editor .cm-line.md-callout-tip.md-callout-title span {
+  color: var(--callout-tip-color);
+}
+
+.markdown-editor .cm-line.md-callout-success {
+  --pm-blockquote-vertical-line-background-color: var(--callout-success-color);
+  --markdown-quote-line-color: var(--callout-success-color);
+}
+
+.markdown-editor .cm-line.md-callout-success.md-callout-title,
+.markdown-editor .cm-line.md-callout-success.md-callout-title span {
+  color: var(--callout-success-color);
+}
+
+.markdown-editor .cm-line.md-callout-question {
+  --pm-blockquote-vertical-line-background-color: var(--callout-question-color);
+  --markdown-quote-line-color: var(--callout-question-color);
+}
+
+.markdown-editor .cm-line.md-callout-question.md-callout-title,
+.markdown-editor .cm-line.md-callout-question.md-callout-title span {
+  color: var(--callout-question-color);
+}
+
+.markdown-editor .cm-line.md-callout-warning {
+  --pm-blockquote-vertical-line-background-color: var(--callout-warning-color);
+  --markdown-quote-line-color: var(--callout-warning-color);
+}
+
+.markdown-editor .cm-line.md-callout-warning.md-callout-title,
+.markdown-editor .cm-line.md-callout-warning.md-callout-title span {
+  color: var(--callout-warning-color);
+}
+
+.markdown-editor .cm-line.md-callout-danger {
+  --pm-blockquote-vertical-line-background-color: var(--callout-danger-color);
+  --markdown-quote-line-color: var(--callout-danger-color);
+}
+
+.markdown-editor .cm-line.md-callout-danger.md-callout-title,
+.markdown-editor .cm-line.md-callout-danger.md-callout-title span {
+  color: var(--callout-danger-color);
+}
+
+.markdown-editor .cm-line.md-callout-example {
+  --pm-blockquote-vertical-line-background-color: var(--callout-example-color);
+  --markdown-quote-line-color: var(--callout-example-color);
+}
+
+.markdown-editor .cm-line.md-callout-example.md-callout-title,
+.markdown-editor .cm-line.md-callout-example.md-callout-title span {
+  color: var(--callout-example-color);
+}
+
+.markdown-editor .cm-line.md-callout-quote {
+  --pm-blockquote-vertical-line-background-color: var(--callout-quote-color);
+  --markdown-quote-line-color: var(--callout-quote-color);
+}
+
+.markdown-editor .cm-line.md-callout-quote.md-callout-title,
+.markdown-editor .cm-line.md-callout-quote.md-callout-title span {
+  color: var(--callout-quote-color);
+}
+
+.markdown-editor .md-image {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+
+.markdown-editor .md-image.missing {
+  outline: 1px dashed var(--red);
+}
+
+.markdown-editor .md-wikilink {
+  color: var(--markdown-link-fg);
+  text-decoration: var(--markdown-link-line);
+  cursor: pointer;
+}
+
+.md-math {
+  color: var(--math-fg);
+  font-size: var(--math-font-size);
+}
+
+.markdown-editor .md-math {
+  cursor: text;
+}
+
+.md-math .katex .cjk_fallback {
+  font-family: var(--markdown-font-family);
+  font-size: var(--math-cjk-font-size);
+}
+
+.md-math-display {
+  display: block;
+  padding: 0.3em 0;
+  background: var(--math-display-bg);
+  text-align: var(--math-display-align);
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.md-math-display .katex-display {
+  margin: 0;
+}
+
+.md-math-display .katex-display > .katex {
+  text-align: inherit;
+}
+
+.md-math-block {
+  display: block;
+  padding: 0.3em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+:is(.md-math, .math-popover-field) math-field {
+  display: inline-block;
+  min-width: 1em;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: inherit;
+  font-size: 1.21em;
+  --caret-color: var(--math-caret-color);
+  --selection-color: var(--math-selection-fg);
+  --selection-background-color: var(--math-selection-bg);
+  --contains-highlight-background-color: var(--math-group-bg);
+  --contains-highlight-color: var(--math-caret-color);
+  --smart-fence-color: var(--math-fence-color);
+  --latex-color: var(--math-command-fg);
+  --primary: var(--math-command-fg);
+}
+
+:is(.md-math, .math-popover-field) math-field::part(container) {
+  min-height: 0;
+  padding: 0;
+}
+
+:is(.md-math-display, .math-popover-display) math-field {
+  display: block;
+}
+
+:is(.md-math-display, .math-popover-display) math-field::part(content) {
+  justify-content: var(--math-display-align);
+  text-align: var(--math-display-align);
+}
+
+:is(.md-math, .math-popover-field) math-field::part(virtual-keyboard-toggle),
+:is(.md-math, .math-popover-field) math-field::part(menu-toggle) {
+  display: none;
+}
+
+.math-popover-anchor {
+  position: fixed;
+  font-size: var(--math-popover-base-size);
+  z-index: 1000;
+  width: 0;
+  height: 0;
+}
+
+.math-popover-anchor > .math-popover {
+  top: auto;
+  right: auto;
+  bottom: 0;
+  left: 0;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  width: max-content;
+  min-width: var(--math-popover-min-width);
+  max-width: var(--math-popover-max-width);
+}
+
+.math-popover-field {
+  color: var(--math-fg);
+  font-size: var(--math-font-size);
+}
+
+.math-popover-field math-field {
+  font-size: calc(1.21em * var(--math-popover-scale));
+}
+
+.math-keyboard-slot {
+  position: fixed;
+  bottom: 0;
+  z-index: 999;
+  container-type: inline-size;
+  --keycap-width: min(var(--math-keycap-max-width), 10cqw);
+}
+
+.math-keyboard-slot > .ML__keyboard,
+.math-keyboard-slot .MLK__backdrop {
+  height: calc(var(--_keyboard-height) + var(--_padding-top) + var(--_padding-bottom));
+}
+
+body {
+  --suggestion-zindex: 1001;
+  --keyboard-background: var(--math-keyboard-bg);
+  --keyboard-toolbar-text: var(--math-keycap-fg);
+  --keyboard-toolbar-background-hover: var(--math-keycap-hover-bg);
+  --keyboard-accent-color: var(--math-keyboard-accent);
+  --keycap-background: var(--math-keycap-bg);
+  --keycap-background-hover: var(--math-keycap-hover-bg);
+  --keycap-text: var(--math-keycap-fg);
+  --keycap-secondary-background: var(--math-keycap-hover-bg);
+  --keycap-secondary-background-hover: var(--math-keycap-bg);
+  --keycap-secondary-text: var(--math-keycap-fg);
+  --variant-panel-background: var(--math-keyboard-bg);
+}
+
+body #mathlive-suggestion-popover {
+  background: var(--math-suggestion-bg);
+  color: var(--math-suggestion-fg);
+  font-size: calc(var(--math-suggestion-font-size) * var(--math-popover-scale));
+}
+
+body #mathlive-suggestion-popover.is-animated {
+  transition: none;
+  animation: none;
+}
+
+body #mathlive-suggestion-popover li {
+  flex: none;
+  align-items: center;
+  height: calc(var(--math-suggestion-row-height) * var(--math-popover-scale));
+  margin: 0;
+  padding: 0 calc(var(--math-suggestion-padding-x) * var(--math-popover-scale));
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+body #mathlive-suggestion-popover :is(.ML__popover__command, .ML__popover__latex) {
+  font-size: inherit;
+}
+
+body #mathlive-suggestion-popover.top-tip::after {
+  border-bottom-color: var(--math-suggestion-bg);
+}
+
+body #mathlive-suggestion-popover.bottom-tip::after {
+  border-top-color: var(--math-suggestion-bg);
+}
+
+body #mathlive-suggestion-popover .ML__popover__current {
+  background: var(--math-suggestion-active-bg);
+  color: inherit;
+}
+
+.markdown-editor .cm-editor .cm-code-block-copy-button:hover {
+  background-image: linear-gradient(var(--markdown-code-button-hover-bg), var(--markdown-code-button-hover-bg));
+}
+
+.markdown-editor .cm-editor .cm-sticky-headings {
+  position: absolute;
+  z-index: 10;
+  background: var(--bg-panel);
+  font-family: var(--markdown-font-family);
+  font-size: var(--markdown-font-size);
+  line-height: var(--markdown-line-height);
+}
+
+.markdown-editor .cm-editor .cm-sticky-headings:not(:empty) {
+  border-bottom: var(--divider-width) solid var(--divider-color);
+}
+
+.markdown-editor .cm-editor .cm-sticky-heading {
+  display: flex;
+  overflow: hidden;
+  font-weight: var(--markdown-heading-weight);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.markdown-editor .cm-editor .cm-sticky-number {
+  box-sizing: border-box;
+  flex: none;
+  padding: 0 3px 0 5px;
+  color: var(--markdown-gutter-fg);
+  font-size: var(--markdown-gutter-size);
+  font-weight: 400;
+  text-align: right;
+}
+
+.markdown-editor .cm-editor .cm-sticky-title {
+  flex: 1;
+  overflow: hidden;
+  min-width: 0;
+  padding: 0 var(--gap-outer);
+  text-overflow: ellipsis;
+}
+
+.markdown-editor .cm-editor .cm-sticky-heading:hover {
+  background-image: var(--hover-layer);
+}
+
+.markdown-editor .cm-editor .cm-link-pending {
+  margin-left: 0.5em;
+  color: var(--fg-muted);
+  font-size: 0.85em;
+}

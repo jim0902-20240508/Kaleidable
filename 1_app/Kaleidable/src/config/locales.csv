@@ -1,0 +1,426 @@
+category,id,zh-TW,en,ja
+app,module_missing,表格模組（view/table）未安裝或載入失敗,The table module (view/table) is not installed or failed to load,表モジュール（view/table）が未インストールか、読み込みに失敗しました
+file,empty_hint,按分頁列的「+」輸入檔案路徑,"Press ""+"" on the tab bar to enter a file path",タブバーの「+」を押してファイルのパスを入力します
+file,loading,載入中…,Loading…,読み込み中…
+file,untitled,未命名,Untitled,無題
+file,close_tab,關閉分頁,Close tab,タブを閉じる
+file,open_failed,無法開啟 {title}：{error},Could not open {title}: {error},{title} を開けませんでした：{error}
+file,unsaved_close,{title} 尚未儲存，再按一次關閉,{title} has unsaved changes. Press again to close,{title} は未保存です。もう一度押すと閉じます
+file,unsaved_title,{title} 有尚未寫入檔案的修改,{title} has changes not written to the file,{title} にファイルへ書き込まれていない変更があります
+file,unsaved_message,關閉前要寫入檔案嗎？,Write them to the file before closing?,閉じる前にファイルへ書き込みますか？
+file,close_save,儲存,Save,保存
+file,close_discard,捨棄,Discard,破棄
+file,close_cancel,取消,Cancel,キャンセル
+file,conflict_title,{title} 已被其他程式修改,{title} was changed by another program,{title} は別のプログラムで変更されました
+file,conflict_message,覆蓋：以本程式的內容寫入檔案。捨棄：丟掉本程式的修改，改用檔案內容。,Overwrite: write this program's content to the file. Discard: drop this program's changes and use the file's content.,上書き：このプログラムの内容をファイルに書き込みます。破棄：このプログラムの変更を捨て、ファイルの内容を使います。
+file,conflict_overwrite,覆蓋,Overwrite,上書き
+file,conflict_discard,捨棄,Discard,破棄
+dry,menu,DRY 檢查,DRY check,DRY チェック
+dry,turn_off,關閉 DRY 檢查,Turn off DRY check,DRY チェックを終了
+dry,none,沒有重複或超量的節點,No repeated or oversized nodes,重複や超過のノードはありません
+dry,copy_report,複製報告,Copy report,レポートをコピー
+dry,copied,已複製 {count} 則警告,Copied {count} warnings,警告を {count} 件コピーしました
+dry,repeat,疑似重複母節點：{path},Possibly repeats a parent: {path},親ノードと重複の可能性：{path}
+dry,children,超過 {limit} 個子項：{path} 有 {count} 個,More than {limit} children: {path} has {count},子ノードが {limit} 個超：{path} は {count} 個
+file,changed_outside,{title} 已被其他程式修改，儲存時可選擇覆蓋或捨棄,{title} was changed by another program. Choose to overwrite or discard when saving,{title} は別のプログラムで変更されました。保存時に上書きか破棄を選べます
+file,type_changed,副檔名已改變，請改回原本的副檔名再儲存,The file extension has changed. Restore the original extension before saving,拡張子が変更されました。元の拡張子に戻してから保存してください
+file,draft_failed,瀏覽器空間不足，修改未能暫存,Not enough browser storage; changes were not stored,ブラウザーの容量が不足し、変更を一時保存できませんでした
+file,path_placeholder,輸入檔案路徑後按 Enter，Esc 取消,"Enter a file path and press Enter, or Esc to cancel",ファイルのパスを入力して Enter、Esc で取り消し
+edit,undo,復原,Undo,元に戻す
+edit,redo,重做,Redo,やり直し
+edit,undone,✓ 已復原變更,✓ Change undone,✓ 変更を元に戻しました
+edit,nothing_to_undo,沒有可復原的變更,Nothing to undo,元に戻す変更がありません
+edit,redone,✓ 已重做變更,✓ Change redone,✓ 変更をやり直しました
+edit,nothing_to_redo,沒有可重做的變更,Nothing to redo,やり直す変更がありません
+api,request_failed,要求失敗,Request failed,リクエストに失敗しました
+url_preview,title,網址預覽,URL preview,URL プレビュー
+url_preview,open,於新視窗開啟,Open in a new window,新しいウィンドウで開く
+url_preview,close,關閉（Esc）,Close (Esc),閉じる（Esc）
+file,pin_tab,釘選分頁,Pin tab,タブを固定
+file,unpin_tab,取消釘選,Unpin tab,タブの固定を解除
+file,pin_save_failed,釘選分頁未能寫入 config-lists.json,Pinned tabs could not be written to config-lists.json,固定タブを config-lists.json に書き込めませんでした
+file,unsupported,此格式的編輯器尚未實作,No editor for this format yet,この形式のエディターはまだ実装されていません
+cell,now_datetime,現在日期+時間,Current date and time,現在の日付と時刻
+cell,now_date,現在日期,Current date,現在の日付
+cell,now_time,現在時間,Current time,現在の時刻
+cell,order_auto,排序：自動,Order: automatic,並び順：自動
+cell,order_custom,排序：自訂,Order: custom,並び順：カスタム
+cell,order_reset,恢復自動,Reset to automatic,自動に戻す
+cell,order_reset_confirm,3 秒內再按一次恢復自動,Press again within 3 seconds to reset the order,3 秒以内にもう一度押すと自動に戻します
+cell,order_no_file,先在「表格」清單加入自訂 tables.csv 才能儲存順序,Add your own tables.csv to the Tables list to save the order,並び順を保存するには「表」リストに独自の tables.csv を追加してください
+clipboard,copied_rows,已複製 {count} 排內容,Copied {count} rows,{count} 行をコピーしました
+clipboard,cut_rows,已剪下 {count} 排內容,Cut {count} rows,{count} 行を切り取りました
+clipboard,access_failed,無法存取剪貼簿：{error},Cannot access the clipboard: {error},クリップボードにアクセスできません：{error}
+clipboard,wrote_rows,✓ 已寫入 {count} 排（可按 {keys} 復原）,✓ Wrote {count} rows (press {keys} to undo),✓ {count} 行に書き込みました（{keys} で元に戻せます）
+clipboard,appended,✓ 已新增 {count} 排到表格最後（可按 {keys} 復原）,✓ Added {count} rows to the end of the table (press {keys} to undo),✓ 表の末尾に {count} 行を追加しました（{keys} で元に戻せます）
+clipboard,appended_columns,✓ 已新增 {count} 欄到最後一欄之後（可按 {keys} 復原）,✓ Added {count} columns after the last column (press {keys} to undo),✓ 最後の列の後に {count} 列を追加しました（{keys} で元に戻せます）
+row,moved,已移動 {count} 排,Moved {count} rows,{count} 行を移動しました
+row,deleted,已刪除 {count} 排,Deleted {count} rows,{count} 行を削除しました
+row,nothing_selected,請先選取要刪除的排,Select the rows to delete first,削除する行を先に選択してください
+row,sorted_no_drag,排序時無法拖曳移動排，請先取消排序,Rows cannot be dragged while sorted. Clear the sort first,並べ替え中は行をドラッグできません。先に並べ替えを解除してください
+row,insert,插入排,Insert row,行を挿入
+row,detail,詳細編輯,Detailed editing,詳細編集
+row_detail,title,詳細編輯：第 {row} 排,Detailed editing: row {row},詳細編集：{row} 行目
+row_detail,done,完成,Done,完了
+row_detail,replaced,已在這一排取代 {count} 處，{keys} 復原,"Replaced {count} in this row, {keys} to undo",この行で {count} 件置換しました。{keys} で元に戻す
+row_detail,done_hint,寫回並關閉（{keys}）,Save and close ({keys}),保存して閉じる（{keys}）
+row_detail,row_missing,這排已不存在，詳細編輯已關閉,The row no longer exists. Detailed editing was closed,この行はもう存在しないため、詳細編集を閉じました
+table,empty,這個檔案沒有欄,This file has no columns,このファイルには列がありません
+table,no_rows,沒有符合的排,No matching rows,一致する行がありません
+table,save,儲存,Save,保存
+table,no_save_path,目前的檔案無法儲存,The current file cannot be saved,現在のファイルは保存できません
+table,saved,檔案已成功儲存,File saved,ファイルを保存しました
+table,save_failed,儲存失敗：{error},Save failed: {error},保存に失敗しました：{error}
+table,view_grid,表格,Grid,表
+table,add_column,新增欄,New column,列を追加
+table,blank_group,（空白）,(Blank),（空白）
+table,filter,篩選,Filter,フィルター
+table,rules,篩選與排序,Filter and sort,フィルターと並べ替え
+table,fields,欄,Columns,列
+table,field_width,欄寬,Width,幅
+table,fold_height,摺疊排高,Fold row height,行の高さを折りたたむ
+table,fold_height_all,摺疊排高（全表）,Fold row height (whole table),行の高さを折りたたむ（表全体）
+table,width_menu,欄寬,Column width,列の幅
+table,width_menu_all,欄寬（全表）,Column width (whole table),列の幅（表全体）
+table,width_auto_content,依內容,Fit content,内容に合わせる
+table,width_auto_header,依標題,Fit header,見出しに合わせる
+table,width_default,預設值,Default,既定値
+table,width_pixels,{width} px,{width} px,{width} px
+table,field_keep_visible,至少要顯示一欄,At least one column must be visible,少なくとも 1 列は表示してください
+table,group,群組,Group,グループ
+table,group_none,無,None,なし
+table,sort,排序,Sort,並べ替え
+markdown,search,搜尋與取代,Find and replace,検索と置換
+table,search_placeholder,搜尋表格…,Search the table…,表を検索…
+table,search_regex,使用規則運算式（Regex）,Use regular expression (Regex),正規表現（Regex）を使う
+table,search_previous,上一個,Previous,前へ
+table,search_step_hint,{label}（{keys}）,{label} ({keys}),{label}（{keys}）
+table,search_next,下一個,Next,次へ
+table,search_position,命中序號,Match number,一致の番号
+table,replace_placeholder,取代為…（Enter 全部取代）,Replace with… (Enter replaces all),置換後…（Enter ですべて置換）
+table,replace_all,全部取代,Replace all,すべて置換
+table,replace_none,沒有可取代的文字,Nothing to replace,置換する文字がありません
+table,replaced_selection,已在選取範圍取代 {count} 處，{keys} 復原,"Replaced {count} in the selection, {keys} to undo",選択範囲で {count} 件置換しました。{keys} で元に戻す
+table,replaced_all,已在整個檔案取代 {count} 處，{keys} 復原,"Replaced {count} in the whole file, {keys} to undo",ファイル全体で {count} 件置換しました。{keys} で元に戻す
+table,filter_add,新增篩選條件,Add filter,フィルターを追加
+table,filter_empty,尚無篩選條件,No filters,フィルターはありません
+table,filter_placeholder,欄名 符號 值，例如：名稱 ~ abc,"Column operator value, e.g. Name ~ abc",列名 記号 値（例：名前 ~ abc）
+table,operator_contains,包含,Contains,含む
+table,operator_not_contains,不包含,Does not contain,含まない
+table,operator_equals,等於（不填值表示為空）,Equals (empty if no value),等しい（値なしは空）
+table,operator_not_equals,不等於（不填值表示不為空）,Does not equal (not empty if no value),等しくない（値なしは空でない）
+table,operator_greater,大於,Greater than,より大きい
+table,operator_greater_equal,大於等於,At least,以上
+table,operator_less,小於,Less than,より小さい
+table,operator_less_equal,小於等於,At most,以下
+table,sort_add,新增排序條件,Add sort,並べ替えを追加
+table,sort_empty,尚無排序條件,No sorting,並べ替えはありません
+table,sort_placeholder,欄名 ↑ 或 欄名 ↓,Column ↑ or Column ↓,列名 ↑ または 列名 ↓
+document,settings,設定,Settings,設定
+table,formats,條件格式,Conditional formats,条件付き書式
+column,moved,已移動 {count} 欄,Moved {count} columns,{count} 列を移動しました
+column,change_type,修改型別,Change type,型を変更
+column,display,顯示格式,Display format,表示形式
+column,display_raw,原值,Raw value,元の値
+column,display_preview,{pattern} → {sample},{pattern} → {sample},{pattern} → {sample}
+column,insert,插入欄,Insert column,列を挿入
+column,sort_asc,遞增排序,Sort ascending,昇順で並べ替え
+column,sort_desc,遞減排序,Sort descending,降順で並べ替え
+column,sort_clear,取消排序,Clear sort,並べ替えを解除
+column,display_skipped,已略過 {count} 欄（型別不同）,Skipped {count} columns of a different type,型が異なる {count} 列をスキップしました
+table,clear_cells,清除內容,Clear contents,内容をクリア
+column,new_name,新欄,New column,新しい列
+column,copy_name,{name} 副本,{name} copy,{name} のコピー
+column,type_text,文字,Text,テキスト
+column,type_longtext,長文字,Long text,長いテキスト
+column,type_number,數字,Number,数値
+column,type_url,網址,URL,URL
+column,type_path,路徑,Path,パス
+column,type_checkbox,勾選,Checkbox,チェックボックス
+column,type_date,日期,Date,日付
+column,type_duration,時長,Duration,時間の長さ
+column,type_select,單選,Select,単一選択
+column,type_multiselect,多選,Multi-select,複数選択
+column,type_category,分類,Category,分類
+cell_check,invalid_value,{type}型別無法解析這個值,{type} cannot parse this value,{type}型ではこの値を解析できません
+outline,no_category,這個檔案沒有分類（category）欄，無法改寫大綱,"This file has no category column, so the outline cannot be edited",このファイルには分類（category）列がないため、アウトラインを編集できません
+outline,changed,內容已變更，請重試,"The content has changed, please retry",内容が変更されました。もう一度お試しください
+convert,no_source_format,無來源格式,No source format,変換元の形式なし
+convert,target,儲存資料夾（留空時與來源相同）,Output folder (empty: same as source),保存先フォルダ（空欄は元と同じ）
+convert,run,匯出,Export,書き出し
+convert,running,匯出中…,Exporting…,書き出し中…
+convert,done_rows,✓ 已輸出 {count} 排,✓ Wrote {count} rows,✓ {count} 行を出力しました
+convert,done_skipped,略過 {count} 行不屬於術語的文字,Skipped {count} lines that are not terms,用語ではない {count} 行を省略しました
+convert,done_rewritten,{count} 排的術語符號已改寫成純文字：第 {rows} 排,Term marks rewritten as plain text in {count} rows: rows {rows},{count} 行の用語記号をプレーンテキストに書き換えました：{rows} 行目
+convert,exists,輸出檔案已存在，按「覆蓋」取代,The output file exists. Press Overwrite to replace it,出力ファイルが既にあります。「上書き」で置き換えます
+convert,failed,轉換失敗：{error},Conversion failed: {error},変換に失敗しました：{error}
+convert,open_result,開啟輸出檔,Open the output file,出力ファイルを開く
+convert,with_template,{format} · {template},{format} · {template},{format} · {template}
+convert,template_mismatch,欄與術語模板不符（{details}）,Columns do not match the term template ({details}),列が用語テンプレートと一致しません（{details}）
+convert,mismatch_missing,缺少：{names},missing: {names},不足：{names}
+convert,mismatch_extra,多出：{names},extra: {names},余分：{names}
+convert,list_separator,、,", ",、
+convert,detail_separator,；,; ,；
+convert,done_lossy,有損轉換：欄名已捨去,Lossy conversion: column names were dropped,非可逆変換：列名は省略されました
+convert,selection_only,僅轉換選取的 {rows} 排 × {columns} 欄,Converting only the selected {rows} rows × {columns} columns,選択した {rows} 行 × {columns} 列のみ変換します
+convert,copied,✓ 已複製 {count} 排到剪貼簿,✓ Copied {count} rows to the clipboard,✓ {count} 行をクリップボードにコピーしました
+convert,copy_failed,無法寫入剪貼簿,Cannot write to the clipboard,クリップボードに書き込めません
+convert,compatibility,相容性轉換,Compatibility conversion,互換変換
+convert,mode_none,不轉換,None,変換しない
+convert,mode_update,更新 HTML（舊 → 新）,Update HTML (old → new),HTML を更新（旧 → 新）
+convert,mode_custom,HTML → 自訂格式,HTML → custom syntax,HTML → 独自形式
+convert,mode_class,自訂格式 → HTML（class）,Custom syntax → HTML (class),独自形式 → HTML（class）
+convert,mode_inline,自訂格式 → HTML（行內樣式）,Custom syntax → HTML (inline styles),独自形式 → HTML（インラインスタイル）
+convert,compatibility_unavailable,相容轉換只支援開啟中的 md 與表格,Compatibility conversion only supports an open md file or table,互換変換は開いている md と表のみ対応しています
+convert,compatibility_result,已轉換 {converted} 處，略過 {skipped} 處,"Converted {converted}, skipped {skipped}",{converted} 件変換、{skipped} 件スキップ
+convert,done_document,✓ 已輸出文件,✓ Document written,✓ 文書を出力しました
+convert,copied_document,✓ 已複製文件到剪貼簿,✓ Document copied to the clipboard,✓ 文書をクリップボードにコピーしました
+convert,source_changed,分頁已切換，已取消轉換,"The tab changed, so the conversion was cancelled",タブが切り替わったため変換を中止しました
+convert,invalid_color,顏色 {name} 無法轉成不透明的色碼,{name} is not an opaque color,{name} を不透明な色コードに変換できません
+convert,text_selection,僅轉換選取的文字（{count} 行）,Converting only the selected text ({count} lines),選択したテキストのみ変換します（{count} 行）
+convert,apply_current,套用到目前文件,Apply to the current document,現在の文書に適用
+convert,export_file,匯出檔案,Export file,ファイルに書き出し
+convert,copy_as,複製為,Copy as,形式を指定してコピー
+convert,export_title,匯出為 {format},Export as {format},{format} で書き出し
+convert,overwrite,覆蓋,Overwrite,上書き
+convert,cancel,取消,Cancel,キャンセル
+convert,close,關閉,Close,閉じる
+format,box,框線表格,Box table,罫線表
+format,csv,CSV,CSV,CSV
+format,tsv,TSV,TSV,TSV
+format,html,HTML,HTML,HTML
+format,md,MD,MD,MD
+format,json,JSON,JSON,JSON
+format,yaml,YAML,YAML,YAML
+format,toml,TOML,TOML,TOML
+format,docx,Word,Word,Word
+format,latex,LaTeX,LaTeX,LaTeX
+template,term,術語,Term,用語
+template,settings,設定,Settings,設定
+template,plain,一般,Plain,標準
+template,table,表格,Table,表
+template,class,文件（class）,Document (class),文書（class）
+template,inline,文件（行內樣式）,Document (inline styles),文書（インラインスタイル）
+cell_format,title,格式條件,Conditional formats,条件付き書式
+cell_format,add,新增規則,Add rule,ルールを追加
+cell_format,empty,尚無規則,No rules,ルールはありません
+cell_format,name,名稱,Name,名前
+cell_format,file_all,所有檔案,All files,すべてのファイル
+cell_format,columns,欄名（; 分隔，* 為整排）,"Columns (; separated, * for whole row)",列名（; 区切り、* で行全体）
+cell_format,types,型別（; 分隔）,Types (; separated),型（; 区切り）
+cell_format,condition,條件，例如：>= 100 或 狀態 = 重要,"Condition, e.g. >= 100 or Status = Important",条件（例：>= 100、状態 = 重要）
+cell_format,fg,文字,Text,文字
+cell_format,bg,底色,Fill,背景
+cell_format,tag_fg,標籤文字,Tag text,タグ文字
+cell_format,tag_bg,標籤底色,Tag fill,タグ背景
+cell_format,tag_preview,標籤,Tag,タグ
+cell_format,tag_colors,標籤:顏色;其他標籤的顏色,tag:color;color for other tags,タグ:色;その他のタグの色
+cell_format,none,無,None,なし
+cell_format,preview,範例,Sample,サンプル
+cell_format,others,其他來源（唯讀）,Other sources (read-only),その他のソース（読み取り専用）
+cell_format,no_file,在設定分頁的「條件格式」清單加入 formats.csv 後即可在此編輯,Add a formats.csv to the Conditional formats list in Settings to edit rules here,設定タブの「条件付き書式」一覧に formats.csv を追加するとここで編集できます
+cell_format,save_failed,存檔失敗：{error},Save failed: {error},保存に失敗しました：{error}
+config_panel,formats_files,條件格式,Conditional formats,条件付き書式
+config_panel,tables_files,表格,Tables,表
+config,kind_formats,格式條件,Formats,条件付き書式
+config,kind_tables,表格設定,Tables,表設定
+source,toggle,原始碼模式,Source mode,ソースモード
+source,not_applied,原始碼有誤，尚未套用到表格：{error},Source has an error and was not applied: {error},ソースに誤りがあり、表に反映されていません：{error}
+source,unclosed_quote,引號沒有成對,Unmatched quote,引用符が対になっていません
+source,no_header,缺少標題排,Missing header row,見出し行がありません
+source,column_count,有資料排未顯示時不能增減欄，請在表格模式操作,Columns cannot be added or removed while some rows are not shown. Use the table view instead,表示されていない行があるときは列を増減できません。表ビューで操作してください
+math,edit_source,改為編輯原文,Edit LaTeX source,LaTeX ソースを編集
+math,show_keyboard,顯示虛擬鍵盤,Show virtual keyboard,仮想キーボードを表示
+math,hide_keyboard,隱藏虛擬鍵盤,Hide virtual keyboard,仮想キーボードを非表示
+math,visual_unavailable,這段公式無法視覺化編輯，請直接修改選取的原文,This formula cannot be edited visually. Edit the selected source directly,この数式はビジュアル編集できません。選択したソースを直接編集してください
+markdown,loading,載入編輯器中…,Loading editor…,エディターを読み込み中…
+markdown,filter_placeholder,~ 文字，或 section ~ 章節名,"~ text, or section ~ heading",~ 文字 または section ~ 見出し
+markdown,sort_sections_ascending,章節 ↑,Sections ↑,見出し ↑
+markdown,sort_sections_descending,章節 ↓,Sections ↓,見出し ↓
+markdown,view_text,Markdown,Markdown,Markdown
+markdown,convert_lossy,轉換會遺失合併、樣式或對齊，3 秒內再按一次執行,"Merges, styles or alignment will be lost; choose again within 3 seconds",結合・書式・揃えが失われます。3 秒以内にもう一度選んでください
+markdown,convert_failed,無法轉換：{error},Could not convert: {error},変換できません：{error}
+markdown,convert_changed,內容已經改變，沒有轉換,The content changed; nothing was converted,内容が変わったため変換しませんでした
+markdown,convert_empty,沒有可轉換的內容,Nothing to convert,変換する内容がありません
+markdown,merge_cells,合併儲存格,Merge cells,セルを結合
+markdown,split_cells,分割儲存格,Split cells,セルを分割
+markdown,merge_blocks,會切開合併儲存格，沒有執行,Not applied: it would split merged cells,結合セルが分割されるため実行しませんでした
+markdown,style_remove,移除樣式,Remove styles,書式を削除
+markdown,style_unchanged,和目前呈現的樣式相同，沒有修改,Already looks like this; nothing changed,現在の表示と同じため変更しませんでした
+markdown,style_background,背景,Background,背景
+markdown,style_border_color,框線顏色,Border color,罫線の色
+markdown,style_border_width,框線寬度,Border width,罫線の太さ
+markdown,style_default,預設,Default,既定
+markdown,style_show,顯示,Show,表示
+markdown,style_hide,隱藏,Hide,非表示
+markdown,style_reset,還原,Reset,元に戻す
+markdown,style_all,全部,All,すべて
+markdown,style_top,上,Top,上
+markdown,style_right,右,Right,右
+markdown,style_bottom,下,Bottom,下
+markdown,style_left,左,Left,左
+markdown,align_left,靠左對齊,Align left,左揃え
+markdown,align_center,置中對齊,Align center,中央揃え
+markdown,align_right,靠右對齊,Align right,右揃え
+markdown,align_none,取消對齊,Clear alignment,配置を解除
+markdown,load_failed,無法載入 Markdown 編輯器，請重新啟動 build.py 打包：{error},Could not load the Markdown editor. Restart build.py to bundle it: {error},Markdown エディターを読み込めません。build.py を再起動してバンドルしてください：{error}
+markdown,not_ready,編輯器尚未就緒,The editor is not ready,エディターの準備ができていません
+markdown,search_placeholder,搜尋內文…（Enter 找下一個）,Search the text… (Enter for next),本文を検索…（Enter で次へ）
+markdown,replaced_all,已在全文取代 {count} 處，{keys} 復原,"Replaced {count} in the text, {keys} to undo",本文全体で {count} 件置換しました。{keys} で元に戻す
+markdown,link_failed,無法開啟連結：{error},Could not open the link: {error},リンクを開けません：{error}
+markdown,custom_bullets_on,已啟用自訂項目符號,Custom bullets on,カスタム箇条書き記号をオンにしました
+markdown,custom_bullets_off,已停用自訂項目符號,Custom bullets off,カスタム箇条書き記号をオフにしました
+markdown,traditional_failed,無法載入簡繁字表：{error},Could not load the Chinese character table: {error},簡体字・繁体字の対応表を読み込めません：{error}
+config_panel,replacements_files,批量搜尋與取代,Batch find and replace,一括検索と置換
+config_panel,conversions_files,HTML 轉換,HTML conversions,HTML 変換
+config,kind_conversions,HTML 轉換規則,HTML conversion rules,HTML 変換ルール
+config_panel,markups_files,文字格式,Text formats,文字書式
+config,kind_markups,文字格式,Text formats,文字書式
+config_panel,type_checks_files,型別檢查,Type checks,型チェック
+config_panel,calendar_formats_files,日曆格式,Calendar formats,カレンダー書式
+config,kind_calendar_formats,日曆格式,Calendar formats,カレンダー書式
+config,kind_type_checks,型別檢查,Type checks,型チェック
+replace,toggle_window,批量搜尋與取代,Batch find and replace,一括検索と置換
+replace,title_all,批量搜尋與取代（全文）,Batch find and replace (all),一括検索と置換（全体）
+replace,title_selection,批量搜尋與取代（選取範圍）,Batch find and replace (selection),一括検索と置換（選択範囲）
+replace,show_window,取代前顯示編輯視窗（{keys}）,Show this window before replacing ({keys}),置換前にこのウィンドウを表示（{keys}）
+replace,window_on,取代前會顯示編輯視窗,The edit window will open before replacing,置換前に編集ウィンドウを表示します
+replace,window_off,取代時直接執行,Replacements will run immediately,置換をすぐに実行します
+replace,profile,規則組,Rule group,ルールグループ
+replace,search,搜尋,Search,検索
+replace,replacement,取代為,Replace with,置換後
+replace,hotkey,快捷鍵,Hotkey,ショートカット
+replace,hotkey_hint,按下要綁定的按鍵，Delete 清除,"Press the keys to bind, Delete to clear",割り当てるキーを押してください。Delete で解除
+replace,hotkey_modifier,需包含 Ctrl（macOS 可用 Cmd）或 Alt，或使用 F1～F12，不可用複製貼上鍵,"Include Ctrl (Cmd on macOS) or Alt, or use F1-F12; clipboard keys are not allowed",Ctrl（macOS は Cmd）か Alt を含めるか F1～F12 を使ってください（コピー・貼り付けは不可）
+replace,hotkey_conflict,{keys} 已用於 {name},{keys} is already used by {name},{keys} は {name} で使用中です
+replace,add,新增規則,Add rule,ルールを追加
+replace,empty,沒有取代規則，請在設定的「批量搜尋與取代」清單加入規則檔,"No rules. Add a rule file to the ""Batch find and replace"" list in settings",ルールがありません。設定の「一括検索と置換」リストにファイルを追加してください
+replace,read_only,這組規則來自「{file}」，選擇該檔案才能編輯,"These rules come from ""{file}"". Select that file to edit them",このルールは「{file}」のものです。編集するにはそのファイルを選択してください
+replace,builtin,內建檔,Built-in file,組み込みファイル
+replace,run,執行取代,Replace,置換を実行
+replace,cancel,取消,Cancel,キャンセル
+replace,no_selection,請先選取要取代的範圍,Select what to replace first,置換する範囲を選択してください
+replace,done,已取代 {count} 處，{keys} 復原,"Replaced {count}, {keys} to undo",{count} 件置換しました。{keys} で元に戻す
+replace,invalid,已略過寫錯的 Regex：{rules},Skipped invalid regex: {rules},無効な正規表現をスキップしました：{rules}
+replace,save_failed,無法儲存規則：{error},Could not save the rules: {error},ルールを保存できません：{error}
+replace,setting_columns,設定檔缺少 path 或 value 欄,The settings file has no path or value column,設定ファイルに path または value 列がありません
+replace,setting_no_file,沒有可寫入的設定檔，只在本次執行有效,No writable settings file; this only applies until reload,書き込める設定ファイルがないため、今回のみ有効です
+replace,setting_failed,無法儲存設定，只在本次執行有效：{error},Could not save the setting; it only applies until reload: {error},設定を保存できないため、今回のみ有効です：{error}
+private,no_url,沒有可開啟的網址,No URL to open,開ける URL がありません
+link,paste_title,貼上網址並抓標題,Paste URL with title,URL を貼り付けてタイトル取得
+link,paste_plain,一般貼上（不抓標題）,Paste without fetching,そのまま貼り付け
+link,enhance,抓取網址標題,Fetch title for URL,URL のタイトルを取得
+link,fetching,抓取標題中…,Fetching title…,タイトル取得中…
+link,no_title,網頁沒有標題,The page has no title,ページにタイトルがありません
+link,failed,抓不到標題，保留原網址：{error},Could not fetch the title; the URL was kept: {error},タイトルを取得できないため URL のままにします：{error}
+link,closed,抓到標題時編輯器已關閉，網址保持原樣,The editor was closed; the URL was left as is,エディタが閉じられたため URL のままです
+link,no_url,游標處沒有網址,No URL at the cursor,カーソル位置に URL がありません
+link,offline,目前離線,You are offline,オフラインです
+color,red,紅,Red,赤
+color,orange,橘,Orange,オレンジ
+color,yellow,黃,Yellow,黄
+color,green,綠,Green,緑
+color,lightblue,淡藍,Light blue,水色
+color,blue,藍,Blue,青
+color,purple,紫,Purple,紫
+color,pink,粉紅,Pink,ピンク
+color,lightorange,淡橘,Light orange,薄いオレンジ
+color,lightyellow,淡黃,Light yellow,薄い黄
+color,gray,灰,Gray,灰
+color,gray_white,灰白,Gray white,灰白
+color,white,白,White,白
+color,brown,棕,Brown,茶
+color,black,黑,Black,黒
+color,darkred,暗紅,Dark red,暗い赤
+color,darkorange,暗橘,Dark orange,暗いオレンジ
+color,darkyellow,暗黃,Dark yellow,暗い黄
+color,darkgreen,暗綠,Dark green,暗い緑
+color,darkblue,暗藍,Dark blue,暗い青
+color,darkpurple,暗紫,Dark purple,暗い紫
+color,darkbrown,暗棕,Dark brown,暗い茶
+color,fg_title,標題,Title,見出し
+color,fg_body,內文,Body,本文
+color,fg_muted,弱化,Muted,淡色
+color,bg_page,頁面,Page,ページ
+color,bg_block,區塊,Block,ブロック
+color,bg_sidebar,側邊欄,Sidebar,サイドバー
+color,bg_panel,面板,Panel,パネル
+color,bg_hover,懸停,Hover,ホバー
+color,bg_active,啟用,Active,アクティブ
+private,failed,無法以無痕模式開啟：{error},Could not open a private window: {error},プライベートウィンドウで開けません：{error}
+file,save_tab,儲存,Save,保存
+file,new_tab,新增分頁,New tab,新しいタブ
+file,reopen_tab,重新開啟關閉的分頁,Reopen closed tab,閉じたタブを開き直す
+file,next_tab,下一個分頁,Next tab,次のタブ
+file,previous_tab,上一個分頁,Previous tab,前のタブ
+replace,all_text,取代全部,Replace in whole file,ファイル全体を置換
+replace,selection_text,取代選取範圍,Replace in selection,選択範囲を置換
+private,open,以無痕模式開啟網址,Open URL in private window,プライベートウィンドウで URL を開く
+markdown,bold,粗體,Bold,太字
+markdown,italic,斜體,Italic,斜体
+markdown,toggle_bullet_list,項目清單,Bullet list,箇条書き
+markdown,toggle_numbered_list,編號清單,Numbered list,番号付きリスト
+markdown,toggle_custom_bullet,自訂項目符號,Custom bullets,カスタム箇条書き記号
+markdown,toggle_callout,Callout,Callout,Callout
+markdown,insert_table,插入表格,Insert table,表を挿入
+markdown,promote_heading,標題升階,Promote heading,見出しレベルを上げる
+markdown,demote_heading,標題降階,Demote heading,見出しレベルを下げる
+markdown,sort_lines,排序選取行,Sort selected lines,選択行を並べ替え
+markdown,move_line_up,行上移,Move line up,行を上へ移動
+markdown,move_line_down,行下移,Move line down,行を下へ移動
+markdown,add_cursor_above,上方新增游標,Add cursor above,上にカーソルを追加
+markdown,add_cursor_below,下方新增游標,Add cursor below,下にカーソルを追加
+markdown,to_traditional,簡體轉繁體,Convert to Traditional Chinese,繁体字に変換
+markdown,menu_format,格式,Format,書式
+markdown,menu_text_color,文字顏色,Text color,文字色
+markdown,menu_highlight,螢光標記,Highlight,ハイライト
+markdown,menu_paragraph,段落,Paragraph,段落
+markdown,menu_line,行,Lines,行
+markdown,menu_convert,轉換與檢視,Convert and view,変換と表示
+markup,red_text,紅色文字,Red text,赤の文字
+markup,orange_text,橘色文字,Orange text,オレンジの文字
+markup,yellow_text,黃色文字,Yellow text,黄の文字
+markup,green_text,綠色文字,Green text,緑の文字
+markup,lightblue_text,淡藍色文字,Light blue text,水色の文字
+markup,blue_text,藍色文字,Blue text,青の文字
+markup,purple_text,紫色文字,Purple text,紫の文字
+markup,white_text,白色文字,White text,白の文字
+markup,black_text,黑色文字,Black text,黒の文字
+markup,red_highlight,紅色標記,Red highlight,赤のハイライト
+markup,orange_highlight,橘色標記,Orange highlight,オレンジのハイライト
+markup,yellow_highlight,黃色標記,Yellow highlight,黄のハイライト
+markup,green_highlight,綠色標記,Green highlight,緑のハイライト
+markup,lightblue_highlight,淡藍色標記,Light blue highlight,水色のハイライト
+markup,blue_highlight,藍色標記,Blue highlight,青のハイライト
+markup,purple_highlight,紫色標記,Purple highlight,紫のハイライト
+markup,white_highlight,白色標記,White highlight,白のハイライト
+markup,black_highlight,黑色標記,Black highlight,黒のハイライト
+markup,horror,恐怖字體,Horror style,ホラー書体
+markup,hover_expand,摺疊內容,Hover expand,折りたたみ内容
+views,add,新增視圖,Add view,ビューを追加
+views,close,關閉視圖,Close view,ビューを閉じる
+views,rename,重新命名,Rename,名前を変更
+views,calendar,日曆,Calendar,カレンダー
+views,gallery,圖庫,Gallery,ギャラリー
+views,kanban,看板,Board,ボード
+views,not_applied,視圖的修改放不進原檔，尚未寫回,The view changes cannot be written to the file yet,ビューの変更はファイルに反映できません
+views,need_date,日曆需要至少一個日期欄,The calendar needs a date column,カレンダーには日付列が必要です
+views,need_group,看板需要至少一個單選或勾選欄,The board needs a select or checkbox column,ボードには単一選択かチェックボックスの列が必要です
+views,no_rows,沒有可顯示的排,No rows to show,表示する行がありません
+views,date_column,日期欄,Date column,日付列
+views,title_column,標題欄,Title column,タイトル列
+views,group_column,分組欄,Group column,グループ列
+views,previous,上一個,Previous,前へ
+views,next,下一個,Next,次へ
+views,mode_year,年,Year,年
+views,mode_month,月,Month,月
+views,mode_week,週,Week,週
+views,mode_day,日,Day,日
+views,all_day,全天,All day,終日
+views,calendar_format,格式,Format,書式
+views,today,今天,Today,今日
+views,unchecked,未勾選,Unchecked,未チェック
+views,checked,已勾選,Checked,チェック済み
+views,empty_group,未填,Empty,未入力
+views,error_line,第 {line} 行：{error},Line {line}: {error},{line} 行目：{error}
+views,cannot_hold,原檔放不下這一行,The file cannot hold this line,この行は元のファイルに保存できません

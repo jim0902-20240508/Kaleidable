@@ -1,0 +1,166 @@
+.global-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: var(--card-border-width) solid var(--border);
+  border-radius: var(--card-radius);
+  background: var(--input-bg);
+  color: var(--fg-title);
+  font: inherit;
+  text-align: left;
+  transition: border-color var(--transition);
+}
+
+.global-card.is-interactive {
+  cursor: pointer;
+}
+
+.global-card.is-interactive:hover {
+  background-image: var(--hover-layer);
+}
+
+.global-card.active {
+  background-color: var(--item-active-bg);
+  border-color: var(--item-active-border);
+}
+
+.global-card:focus-visible {
+  border-color: var(--border-focus);
+  outline: none;
+}
+
+.global-card.is-placeholder {
+  border-style: dashed;
+}
+
+.global-card.is-invalid {
+  border-color: var(--red);
+}
+
+.global-card-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  width: var(--card-icon-size);
+  height: var(--card-icon-size);
+  color: var(--fg-body);
+}
+
+.global-card-icon img,
+.global-card-icon .global-icon {
+  width: var(--card-icon-size);
+  height: var(--card-icon-size);
+}
+
+.global-card-name {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: var(--card-font-size);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.global-card-check {
+  display: inline-flex;
+  flex-shrink: 0;
+  margin-left: auto;
+  color: var(--fg-title);
+  opacity: 0;
+  transform: scale(0.85);
+  transition: opacity var(--transition), transform var(--transition);
+}
+
+.global-card-check .global-icon {
+  width: var(--button-icon-size);
+  height: var(--button-icon-size);
+}
+
+.global-card-check.is-on {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.global-card.is-compact .global-card-name {
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: normal;
+}
+
+.global-card.is-compact {
+  gap: 4px;
+  padding: 0 var(--card-compact-padding);
+  border-width: var(--card-compact-border-width);
+  border-radius: var(--card-compact-radius);
+  font-weight: var(--card-compact-font-weight);
+  color: inherit;
+  font-size: var(--card-compact-font-size);
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.global-card-list {
+  display: inline-flex;
+  flex-wrap: nowrap;
+  gap: 4px;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  vertical-align: middle;
+}
+
+.global-card.is-compact:not(.is-invalid) {
+  border-color: var(--card-compact-border);
+}
+
+.global-card.tag-level-1,
+.suggest-label.tag-level-1 {
+  color: var(--hierarchy-color-1);
+}
+
+.global-card.tag-level-2,
+.suggest-label.tag-level-2 {
+  color: var(--hierarchy-color-2);
+}
+
+.global-card.tag-level-3,
+.suggest-label.tag-level-3 {
+  color: var(--hierarchy-color-3);
+}
+
+.global-card.tag-level-4,
+.suggest-label.tag-level-4 {
+  color: var(--hierarchy-color-4);
+}
+
+.global-card.tag-level-5,
+.suggest-label.tag-level-5 {
+  color: var(--hierarchy-color-5);
+}
+
+.global-card.tag-level-6,
+.suggest-label.tag-level-6 {
+  color: var(--hierarchy-color-6);
+}
+
+.global-card.tag-level-7,
+.suggest-label.tag-level-7 {
+  color: var(--hierarchy-color-7);
+}
+
+.global-card.tag-level-8,
+.suggest-label.tag-level-8 {
+  color: var(--hierarchy-color-8);
+}
+
+.global-card.tag-level-9,
+.suggest-label.tag-level-9 {
+  color: var(--hierarchy-color-9);
+}
+
+:where([class*="format-fg-"]) .global-card[class*="tag-level-"] {
+  color: inherit;
+}

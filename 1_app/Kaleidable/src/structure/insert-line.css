@@ -1,0 +1,50 @@
+.insert-line {
+  position: absolute;
+  z-index: 11;
+  pointer-events: none;
+  background: var(--indicator-color);
+}
+
+.insert-line-row {
+  width: var(--insert-line-length);
+  height: var(--indicator-width);
+  transform: translateY(-50%);
+}
+
+.insert-line-column {
+  width: var(--indicator-width);
+  height: var(--insert-line-length);
+  transform: translateX(-50%);
+}
+
+.insert-line-button {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--indicator-button-size);
+  height: var(--indicator-button-size);
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: var(--indicator-color);
+  cursor: pointer;
+  pointer-events: auto;
+  transform: translate(-50%, -50%);
+}
+
+.insert-line-row .insert-line-button {
+  top: 50%;
+  left: 0;
+}
+
+.insert-line-column .insert-line-button {
+  top: 0;
+  left: 50%;
+}
+
+.insert-line-button .global-icon {
+  width: 75%;
+  height: 75%;
+  color: var(--bg-page);
+}

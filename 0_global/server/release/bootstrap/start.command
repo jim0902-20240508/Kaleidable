@@ -1,0 +1,9 @@
+#!/bin/sh
+cd "$(dirname "$0")" || exit 1
+sh ./start.sh
+status=$?
+if [ "$status" -ne 0 ]; then
+    printf "按 Enter 鍵結束..."
+    read -r _
+fi
+exit "$status"

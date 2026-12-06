@@ -1,0 +1,19 @@
+.text-input {
+  height: 26px;
+  box-sizing: border-box;
+  padding: 0 6px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--input-bg);
+  color: var(--fg-title);
+  font: inherit;
+  outline: none;
+}
+
+.text-input:focus {
+  border-color: var(--border-focus);
+}
+
+.text-input.invalid {
+  border-color: var(--red);
+}

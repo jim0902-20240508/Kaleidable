@@ -1,0 +1,171 @@
+.md-table-host {
+  padding: 2px 6px;
+  cursor: default;
+}
+
+.md-table {
+  position: relative;
+  outline: none;
+  user-select: none;
+}
+
+.md-table-scroll {
+  overflow-x: auto;
+}
+
+.md-table table {
+  border-collapse: collapse;
+  line-height: var(--markdown-line-height);
+}
+
+.md-table .md-table-cell {
+  min-width: 60px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.md-table .md-table-cell.selected-cell {
+  --edge-top: 0px;
+  --edge-bottom: 0px;
+  --edge-left: 0px;
+  --edge-right: 0px;
+  box-shadow:
+    inset 0 var(--edge-top) 0 var(--table-selection-border),
+    inset 0 calc(-1 * var(--edge-bottom)) 0 var(--table-selection-border),
+    inset var(--edge-left) 0 0 var(--table-selection-border),
+    inset calc(-1 * var(--edge-right)) 0 0 var(--table-selection-border);
+}
+
+.md-table .selected-cell.sel-border-top { --edge-top: 1px; }
+.md-table .selected-cell.sel-border-bottom { --edge-bottom: 1px; }
+.md-table .selected-cell.sel-border-left { --edge-left: 1px; }
+.md-table .selected-cell.sel-border-right { --edge-right: 1px; }
+
+.md-table .md-table-cell.editing {
+  outline: 2px solid var(--table-selection-border);
+  outline-offset: -2px;
+  cursor: text;
+}
+
+.md-table table .table-corner {
+  cursor: pointer;
+}
+
+.html-style-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 6px;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-block);
+}
+
+.html-style-line,
+.html-style-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+.html-style-label {
+  display: inline-flex;
+  color: var(--fg-title);
+}
+
+.html-style-swatch {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.html-style-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--fg-body);
+  cursor: pointer;
+}
+
+.html-style-button .global-icon,
+.html-style-label .global-icon {
+  width: var(--button-icon-size);
+  height: var(--button-icon-size);
+}
+
+.html-style-button:hover {
+  background-image: var(--hover-layer);
+}
+
+.html-style-swatch.selected,
+.html-style-button.selected {
+  border-color: var(--border-focus);
+}
+
+.md-table-text {
+  min-height: calc(1em * var(--markdown-line-height));
+  overflow-wrap: anywhere;
+}
+
+.md-table-input {
+  display: block;
+  width: 100%;
+  min-width: 4em;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  text-align: inherit;
+  field-sizing: content;
+  outline: none;
+  overflow: hidden;
+  resize: none;
+  user-select: text;
+}
+
+.md-table table :is(.column-number, .row-num-header, .row-num-cell) {
+  height: var(--table-row-height);
+  padding: 0 8px;
+  border: none;
+  color: var(--fg-body);
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.md-table table :is(.row-num-header, .row-num-cell) {
+  min-width: 60px;
+}
+
+.md-table table .row-num-cell {
+  font-size: var(--table-font-size);
+  font-weight: inherit;
+}
+
+.md-table table tr > :is(.column-number, .row-num-header),
+.md-table table tbody tr:nth-child(n) > .row-num-cell {
+  background: transparent;
+}
+
+.md-table table .column-number {
+  border-bottom: 1px solid var(--table-border);
+}
+
+.md-table:not(:focus-within) table :is(.column-number, .md-table-row-number, .table-corner) {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.md-table table tr:not(:first-child) > .row-num-header,
+.md-table table .row-num-cell {
+  border-right: 1px solid var(--table-border);
+}

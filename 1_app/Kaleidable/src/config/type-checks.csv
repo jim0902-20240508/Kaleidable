@@ -1,0 +1,6 @@
+type,check,value,enabled
+number,parse,,
+date,parse,,
+duration,parse,,
+url,pattern,^(https?:|mailto:),
+checkbox,values,1;true;yes;y;v;✓;0;false;no;n,

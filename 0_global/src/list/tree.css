@@ -1,0 +1,60 @@
+.tree-node {
+  position: relative;
+}
+
+.tree-row {
+  height: var(--tree-row-height);
+  flex-shrink: 0;
+}
+
+.tree-row.sticky {
+  position: sticky;
+  top: calc(var(--tree-depth) * var(--tree-row-height));
+  z-index: calc(100 - var(--tree-depth));
+  background: var(--bg-page);
+  container-type: scroll-state;
+}
+
+@container scroll-state(stuck: top) {
+  .tree-row.sticky > * {
+    filter: brightness(var(--sticky-scroll-brightness));
+  }
+}
+
+.tree-row:hover,
+.tree-row.selected {
+  z-index: 200;
+}
+
+.tree-children {
+  position: relative;
+  padding-left: 16px;
+}
+
+.tree-children::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  opacity: 0.85;
+}
+
+.tree-count {
+  flex-shrink: 0;
+  min-width: 6ch;
+  font-size: 10px;
+  font-weight: 600;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--hierarchy-color);
+}
+
+.tree-children.collapsed {
+  display: none;
+}
+
+.tree-row.sticky.selected {
+  background-color: var(--item-active-bg);
+}

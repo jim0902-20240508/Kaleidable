@@ -1,0 +1,18 @@
+.global-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 8px 16px;
+  background: var(--bg-block);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--fg-title);
+  font-size: 13px;
+  z-index: 110;
+  pointer-events: none;
+  visibility: hidden;
+}
+.global-toast.show {
+  visibility: visible;
+}

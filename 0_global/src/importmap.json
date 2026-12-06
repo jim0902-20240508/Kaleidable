@@ -1,0 +1,18 @@
+{
+  "imports": {
+    "preact": "/@dev_modules/preact/dist/preact.mjs",
+    "preact/hooks": "/@dev_modules/preact/hooks/dist/hooks.mjs",
+    "@preact/signals": "/@dev_modules/@preact/signals/dist/signals.module.js",
+    "@preact/signals-core": "/@dev_modules/@preact/signals-core/dist/signals-core.module.js",
+    "htm": "/@dev_modules/htm/dist/htm.module.js",
+    "@codemirror/state": "/@dev_modules/@codemirror/state/dist/index.js",
+    "@codemirror/view": "/@dev_modules/@codemirror/view/dist/index.js",
+    "style-mod": "/@dev_modules/style-mod/src/style-mod.js",
+    "w3c-keyname": "/@dev_modules/w3c-keyname/index.js",
+    "crelt": "/@dev_modules/crelt/index.js",
+    "@marijn/find-cluster-break": "/@dev_modules/@marijn/find-cluster-break/src/index.js",
+    "katex": "/@dev_modules/katex/dist/katex.mjs",
+    "mathlive":"/@dev_modules/mathlive/mathlive.min.mjs",
+    "@global/": "/@global/"
+  }
+}

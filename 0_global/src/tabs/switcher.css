@@ -1,0 +1,81 @@
+.switcher-root {
+  color-scheme: dark;
+  scrollbar-color: auto;
+  scrollbar-width: auto;
+  font-family: var(--font-family);
+}
+
+.switcher-root,
+.switcher-root * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.switcher-root .switcher-backdrop {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  pointer-events: auto;
+}
+
+.switcher-root .switcher-backdrop.visible {
+  display: flex;
+}
+
+.switcher-root .switcher-modal {
+  width: var(--width);
+  max-width: 95vw;
+  min-width: 320px;
+  max-height: calc(100vh - 48px);
+  display: flex;
+  flex-direction: column;
+  padding: var(--gap-outer);
+  background: var(--bg-page);
+  border: 1px solid var(--border);
+  position: relative;
+  contain: layout style;
+}
+
+.switcher-root .grid-container {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  gap: var(--gap-y) var(--gap-x);
+  overflow-y: auto;
+  min-height: 0;
+  padding: 0;
+  outline: none;
+  contain: content;
+}
+
+.switcher-root .grid-container.flow-u {
+  grid-auto-flow: column;
+}
+
+.switcher-root .tab-indices {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  user-select: none;
+  line-height: 1.3;
+}
+
+.switcher-root .tab-index-num {
+  font-size: var(--item-title-size);
+  font-weight: var(--item-title-weight);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: pre;
+}
+
+.switcher-root .tab-index-path {
+  color: var(--index-path-color);
+}
+
+.switcher-root .tab-index-mru {
+  color: var(--index-mru-color);
+}

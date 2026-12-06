@@ -1,0 +1,105 @@
+name: kaleidable-release
+
+on:
+  push:
+    tags:
+      - 'kaleidable-v*'
+
+env:
+  PYTHONUTF8: '1'
+  PROJECT_DIR: 1_dev/1_project
+  FONT_URL: https://github.com/google/fonts/raw/main/ofl/notosanstc/NotoSansTC%5Bwght%5D.ttf
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: ${{ env.PROJECT_DIR }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: python -m pip install -r ${{ env.PROJECT_DIR }}/1_app/Kaleidable/requirements.txt
+      - run: python -m unittest discover -s tests
+        working-directory: ${{ env.PROJECT_DIR }}/0_global
+      - run: python -m unittest discover -s tests
+        working-directory: ${{ env.PROJECT_DIR }}/1_app/Kaleidable
+
+  package:
+    needs: test
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            artifact: Kaleidable-*-windows.exe
+          - os: macos-latest
+            artifact: Kaleidable-*-macos.dmg
+          - os: ubuntu-latest
+            artifact: Kaleidable-*-linux.deb
+    runs-on: ${{ matrix.os }}
+    env:
+      DEV_MODULES_DIR: ${{ github.workspace }}/dev_modules
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: ${{ env.PROJECT_DIR }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install -g pnpm esbuild
+      - run: |
+          mkdir -p "$DEV_MODULES_DIR"
+          cp $PROJECT_DIR/0_global/server/release/dev_modules/{package.json,pnpm-lock.yaml,pnpm-workspace.yaml} "$DEV_MODULES_DIR"
+          cd "$DEV_MODULES_DIR" && pnpm install --frozen-lockfile
+        shell: bash
+      - run: curl -fsSL -o "$PROJECT_DIR/1_app/Kaleidable/src/fonts/NotoSansTC-Variable.ttf" "$FONT_URL"
+        shell: bash
+      - run: python -m pip install -r src/platform/desktop/requirements.txt
+        working-directory: ${{ env.PROJECT_DIR }}/1_app/Kaleidable
+      - if: matrix.os == 'ubuntu-latest'
+        run: sudo apt-get install -y python3-gi gir1.2-webkit2-4.1 libgl1 libxcb-cursor0 && python -m pip install "pywebview[qt]"
+      - if: matrix.os == 'windows-latest'
+        run: choco install innosetup -y
+      - run: python src/platform/desktop/package.py --version "${GITHUB_REF_NAME#kaleidable-v}"
+        shell: bash
+        working-directory: ${{ env.PROJECT_DIR }}/1_app/Kaleidable
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installer-${{ matrix.os }}
+          path: ${{ env.PROJECT_DIR }}/1_app/Kaleidable/dist/desktop/${{ matrix.artifact }}
+
+  publish:
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: ${{ env.PROJECT_DIR }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          path: installers
+          merge-multiple: true
+      - run: python server/release/pack.py
+        working-directory: ${{ env.PROJECT_DIR }}/0_global
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            installers/*
+            ${{ env.PROJECT_DIR }}/0_global/dist/release/1_dev.zip

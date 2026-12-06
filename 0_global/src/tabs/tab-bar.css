@@ -1,0 +1,101 @@
+.tab-bar {
+  display: flex;
+  align-items: stretch;
+  flex-shrink: 0;
+  min-width: 0;
+  height: 30px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  background: var(--bg-sidebar);
+  border-bottom: var(--divider-tab-bar-width) solid var(--divider-tab-bar-color);
+  font-family: var(--font-family);
+  font-size: 12px;
+  user-select: none;
+  scrollbar-width: none;
+}
+.tab-bar-tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+  padding: 0 6px 0 10px;
+  box-sizing: border-box;
+  border-right: var(--divider-tab-width) solid var(--divider-tab-color);
+  color: var(--fg-body);
+  cursor: pointer;
+}
+.tab-bar-tab:hover {
+  background-image: var(--hover-layer);
+}
+.tab-bar-tab.active {
+  background-color: var(--bg-active);
+  color: var(--fg-title);
+  font-weight: var(--item-title-weight);
+}
+.tab-bar-tab.selected {
+  background-color: var(--item-active-bg);
+  box-shadow: inset 0 0 0 var(--item-border-width) var(--item-active-border);
+}
+.tab-bar-tab.pinned {
+  padding-right: 10px;
+}
+.tab-bar-tab.drop-before {
+  box-shadow: inset var(--indicator-width) 0 0 var(--indicator-color);
+}
+.tab-bar-tab.drop-after {
+  box-shadow: inset calc(-1 * var(--indicator-width)) 0 0 var(--indicator-color);
+}
+.tab-bar-pin {
+  display: flex;
+  flex-shrink: 0;
+}
+.tab-bar-pin .global-icon {
+  width: 12px;
+  height: 12px;
+}
+.tab-bar-title {
+  white-space: nowrap;
+}
+.tab-bar-dirty {
+  display: none;
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--fg-title);
+}
+.tab-bar-tab.dirty .tab-bar-dirty {
+  display: block;
+}
+.tab-bar-close,
+.tab-bar-add {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius);
+  color: inherit;
+  cursor: pointer;
+}
+.tab-bar-close {
+  width: 16px;
+  height: 16px;
+}
+.tab-bar-add {
+  width: 30px;
+}
+.tab-bar-close .global-icon {
+  width: 10px;
+  height: 10px;
+}
+.tab-bar-add .global-icon {
+  width: 12px;
+  height: 12px;
+}
+.tab-bar-close:hover,
+.tab-bar-add:hover {
+  background-image: var(--hover-layer);
+}

@@ -1,0 +1,9 @@
+
+.env
+__pycache__/
+*.pyc
+
+config.yaml
+config-lists.json
+src/generated/
+dist/

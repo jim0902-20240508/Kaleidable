@@ -1,0 +1,7 @@
+category,id,value
+project,global,
+project,kaleidable,
+exclude,handoff-*,
+modules,package.json,
+modules,pnpm-lock.yaml,
+modules,pnpm-workspace.yaml,

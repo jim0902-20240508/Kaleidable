@@ -1,0 +1,41 @@
+.outline-sidebar {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  width: 338px;
+  min-width: 120px;
+  max-width: 600px;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  border-right: var(--divider-left-width) solid var(--divider-left-color);
+}
+
+.outline-sidebar .outline-item.outline-wet {
+  border-color: var(--outline-wet-border);
+}
+
+.outline-resizer {
+  position: relative;
+  z-index: 10;
+  flex-shrink: 0;
+  width: 4px;
+  cursor: col-resize;
+  background: transparent;
+  transition: background var(--transition);
+}
+
+.outline-resizer::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -3px;
+  right: -1px;
+  cursor: col-resize;
+}
+
+.outline-resizer:hover,
+.outline-resizer.dragging {
+  background: var(--fg-title);
+}

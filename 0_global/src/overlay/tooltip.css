@@ -1,0 +1,34 @@
+.global-tooltip {
+  position: fixed;
+  right: auto;
+  bottom: auto;
+  box-sizing: border-box;
+  margin: 0;
+  pointer-events: auto;
+  background: var(--tooltip-bg);
+  border: var(--tooltip-border-width) solid var(--tooltip-border);
+  border-radius: var(--tooltip-radius);
+  padding: var(--gap-outer);
+  max-width: min(var(--tooltip-max-width), 80vw);
+  max-height: min(80vh, var(--floating-max-height));
+  overflow-y: auto;
+  white-space: pre-wrap;
+  line-height: 1.4;
+  z-index: 99999;
+  display: none;
+  font-size: var(--tooltip-font-size);
+  color: var(--tooltip-fg);
+}
+
+.global-tooltip .global-tooltip-label {
+  font-size: var(--tooltip-label-font-size);
+  font-weight: 600;
+  margin-bottom: 2px;
+  letter-spacing: 0.5px;
+}
+
+.global-tooltip .global-tooltip-example {
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px solid var(--tooltip-border);
+}

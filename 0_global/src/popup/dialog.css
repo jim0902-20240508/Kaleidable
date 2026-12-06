@@ -1,0 +1,62 @@
+.global-dialog-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.global-dialog-layer.top-end {
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: var(--gap-outer);
+}
+
+.global-dialog {
+  box-sizing: border-box;
+  min-width: 320px;
+  max-width: min(520px, calc(100vw - 2 * var(--gap-outer)));
+  padding: var(--gap-outer);
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--fg-body);
+  outline: none;
+}
+
+.global-dialog-title {
+  margin-bottom: 8px;
+  color: var(--fg-title);
+  font-weight: 600;
+}
+
+.global-dialog-message {
+  margin-bottom: var(--gap-outer);
+  white-space: pre-wrap;
+}
+
+.global-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.global-dialog-button {
+  padding: var(--gap-inner-y) var(--gap-inner-x);
+  background: var(--bg-block);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--fg-title);
+  font: inherit;
+  cursor: pointer;
+}
+
+.global-dialog-button:hover {
+  background-image: var(--hover-layer);
+}
+
+.global-dialog-button:focus-visible {
+  border-color: var(--border-focus);
+  outline: none;
+}

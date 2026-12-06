@@ -1,0 +1,27 @@
+# 1. 預先忽略根目錄下的所有檔案與資料夾
+/*
+
+# 2. 白名單：必須保留的重要根目錄設定檔
+!/.gitignore
+!/.gitattributes
+!/PLAN.md
+!/build.py
+!/build.csv
+!/tsconfig.json
+!/.npmrc
+!/package*.json
+
+# 3. 白名單：原始碼資料夾
+!/src/
+!/server/
+!/tests/
+
+# 4. 白名單：套件鎖定檔（如有使用）
+!/pnpm-lock.yaml
+
+# 5. 排除白名單內的建置產物
+__pycache__/
+
+# 6. 白名單：README 來源與建置產物排除
+!/README.csv
+src/generated/

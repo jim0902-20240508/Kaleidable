@@ -1,0 +1,21 @@
+﻿action,start,end
+red_text,=🔴,=
+orange_text,=🟠,=
+yellow_text,=🟡,=
+green_text,=🟢,=
+lightblue_text,=🎨66ffff ,=
+blue_text,=🔵,=
+purple_text,=🟣,=
+white_text,=⚪,=
+black_text,=⚫,=
+red_highlight,==🔴,==
+orange_highlight,==🟠,==
+yellow_highlight,==🟡,==
+green_highlight,==🟢,==
+lightblue_highlight,==🎨009999 ,==
+blue_highlight,==🔵,==
+purple_highlight,==🟣,==
+white_highlight,==⚪,==
+black_highlight,==⚫,==
+horror,"<p class=""horror"">",</p>
+hover_expand,▶,◀

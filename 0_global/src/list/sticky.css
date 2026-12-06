@@ -1,0 +1,3 @@
+.global-sticky-row > * {
+  filter: brightness(var(--sticky-scroll-brightness));
+}

@@ -1,0 +1,11 @@
+{
+  "id": "/index.html",
+  "name": "Kaleidable",
+  "short_name": "Kaleidable",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#222222",
+  "theme_color": "#222222",
+  "icons": [{ "src": "app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

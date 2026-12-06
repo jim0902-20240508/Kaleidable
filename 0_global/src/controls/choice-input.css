@@ -1,0 +1,8 @@
+.choice-input > input {
+  width: 100%;
+  cursor: pointer;
+}
+
+.choice-input > input:focus {
+  cursor: text;
+}
