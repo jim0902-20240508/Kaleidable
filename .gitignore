@@ -2,6 +2,7 @@
 /*
 !/.gitignore
 !/.gitattributes
+!/LICENSE
 !/.github/
 !/0_global/
 !/1_app/
