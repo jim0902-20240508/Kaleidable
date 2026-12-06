@@ -140,6 +140,7 @@ class TextFileTest(unittest.TestCase):
         self.assertEqual(client.post("/api/save-text", json={**body, "expected_mtime": None}).status_code, 200)
         self.assertEqual(self.file.read_bytes(), b"b\n")
 
+    @unittest.skipUnless(sys.platform == 'win32', '檔案鎖只在 Windows 擋住取代')
     def test_locked_file_reports_423_and_keeps_original(self):
         self.file.write_bytes(b"a\n")
         with open(self.file, "rb"), patch("document.file.REPLACE_RETRY_SECONDS", 0):

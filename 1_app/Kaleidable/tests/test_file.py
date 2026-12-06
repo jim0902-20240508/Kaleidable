@@ -106,6 +106,7 @@ class LoadSaveTest(unittest.TestCase):
         self.assertRegex(self.file.read_text(encoding="utf-8"), r"^名稱\n\d+\n$")
         self.assertEqual(list(Path(self.tmp.name).glob("*.tmp")), [])
 
+    @unittest.skipUnless(sys.platform == 'win32', '檔案鎖只在 Windows 擋住取代')
     def test_locked_file_reports_423_and_keeps_original(self):
         self.write("名稱\na\n".encode("utf-8"))
         columns = self.load()["columns"]

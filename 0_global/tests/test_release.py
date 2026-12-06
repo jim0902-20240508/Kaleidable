@@ -19,7 +19,7 @@ class PackTest(unittest.TestCase):
     def setUp(self):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
-        self.folder = Path(folder.name)
+        self.folder = Path(folder.name).resolve()
         self.root = self.folder / 'dev' / '1_project' / '0_global'
         self.modules = self.folder / 'modules'
         self.write(self.modules / 'package.json', '{}')

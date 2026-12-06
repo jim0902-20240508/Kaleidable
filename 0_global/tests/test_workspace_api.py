@@ -147,7 +147,7 @@ class CreateTest(unittest.TestCase):
 
     def test_locates_moved_file_by_identity(self):
         with tempfile.TemporaryDirectory() as folder:
-            root = Path(folder)
+            root = Path(folder).resolve()
             (root / 'inner').mkdir()
             original = root / 'a.md'
             original.write_text('x', encoding='utf-8')
